@@ -1,0 +1,938 @@
+year,asg_date,team_group,player_id,player,team,starter,played
+1990,1990-02-11,East,jordami01,Michael Jordan,CHI,True,True
+1990,1990-02-11,East,thomais01,Isiah Thomas,DET,True,True
+1990,1990-02-11,East,ewingpa01,Patrick Ewing,NYK,True,True
+1990,1990-02-11,East,birdla01,Larry Bird,BOS,True,True
+1990,1990-02-11,East,barklch01,Charles Barkley,PHI,True,True
+1990,1990-02-11,East,parisro01,Robert Parish,BOS,False,True
+1990,1990-02-11,East,mchalke01,Kevin McHale,BOS,False,True
+1990,1990-02-11,East,dumarjo01,Joe Dumars,DET,False,True
+1990,1990-02-11,East,wilkido01,Dominique Wilkins,ATL,False,True
+1990,1990-02-11,East,millere01,Reggie Miller,IND,False,True
+1990,1990-02-11,East,pippesc01,Scottie Pippen,CHI,False,True
+1990,1990-02-11,East,rodmade01,Dennis Rodman,DET,False,True
+1990,1990-02-11,West,olajuha01,Hakeem Olajuwon,HOU,True,True
+1990,1990-02-11,West,johnsma02,Magic Johnson,LAL,True,True
+1990,1990-02-11,West,worthja01,James Worthy,LAL,True,True
+1990,1990-02-11,West,stockjo01,John Stockton,UTA,True,True
+1990,1990-02-11,West,greenac01,A.C. Green,LAL,True,True
+1990,1990-02-11,West,robinda01,David Robinson,SAS,False,True
+1990,1990-02-11,West,leverfa01,Fat Lever,DEN,False,True
+1990,1990-02-11,West,chambto01,Tom Chambers,PHO,False,True
+1990,1990-02-11,West,blackro01,Rolando Blackman,DAL,False,True
+1990,1990-02-11,West,drexlcl01,Clyde Drexler,POR,False,True
+1990,1990-02-11,West,mullich01,Chris Mullin,GSW,False,True
+1990,1990-02-11,West,johnske02,Kevin Johnson,PHO,False,True
+1990,1990-02-11,West,malonka01,Karl Malone,,,False
+1991,1991-02-10,East,jordami01,Michael Jordan,CHI,True,True
+1991,1991-02-10,East,barklch01,Charles Barkley,PHI,True,True
+1991,1991-02-10,East,ewingpa01,Patrick Ewing,NYK,True,True
+1991,1991-02-10,East,kingbe01,Bernard King,WSB,True,True
+1991,1991-02-10,East,dumarjo01,Joe Dumars,DET,True,True
+1991,1991-02-10,East,wilkido01,Dominique Wilkins,ATL,False,True
+1991,1991-02-10,East,piercri01,Ricky Pierce,MIL,False,True
+1991,1991-02-10,East,hawkihe01,Hersey Hawkins,PHI,False,True
+1991,1991-02-10,East,mchalke01,Kevin McHale,BOS,False,True
+1991,1991-02-10,East,daughbr01,Brad Daugherty,CLE,False,True
+1991,1991-02-10,East,roberal01,Alvin Robertson,MIL,False,True
+1991,1991-02-10,East,parisro01,Robert Parish,BOS,False,True
+1991,1991-02-10,West,malonka01,Karl Malone,UTA,True,True
+1991,1991-02-10,West,johnsma02,Magic Johnson,LAL,True,True
+1991,1991-02-10,West,mullich01,Chris Mullin,GSW,True,True
+1991,1991-02-10,West,johnske02,Kevin Johnson,PHO,True,True
+1991,1991-02-10,West,robinda01,David Robinson,SAS,True,True
+1991,1991-02-10,West,worthja01,James Worthy,LAL,False,True
+1991,1991-02-10,West,drexlcl01,Clyde Drexler,POR,False,True
+1991,1991-02-10,West,duckwke01,Kevin Duckworth,POR,False,True
+1991,1991-02-10,West,chambto01,Tom Chambers,PHO,False,True
+1991,1991-02-10,West,portete01,Terry Porter,POR,False,True
+1991,1991-02-10,West,hardati01,Tim Hardaway,GSW,False,True
+1991,1991-02-10,West,stockjo01,John Stockton,UTA,False,True
+1991,1991-02-10,East,birdla01,Larry Bird,,,False
+1991,1991-02-10,East,thomais01,Isiah Thomas,,,False
+1992,1992-02-09,West,johnsma02,Magic Johnson,LAL,True,True
+1992,1992-02-09,West,drexlcl01,Clyde Drexler,POR,True,True
+1992,1992-02-09,West,mullich01,Chris Mullin,GSW,True,True
+1992,1992-02-09,West,malonka01,Karl Malone,UTA,True,True
+1992,1992-02-09,West,robinda01,David Robinson,SAS,True,True
+1992,1992-02-09,West,hornaje01,Jeff Hornacek,PHO,False,True
+1992,1992-02-09,West,hardati01,Tim Hardaway,GSW,False,True
+1992,1992-02-09,West,olajuha01,Hakeem Olajuwon,HOU,False,True
+1992,1992-02-09,West,stockjo01,John Stockton,UTA,False,True
+1992,1992-02-09,West,worthja01,James Worthy,LAL,False,True
+1992,1992-02-09,West,majerda01,Dan Majerle,PHO,False,True
+1992,1992-02-09,West,mutomdi01,Dikembe Mutombo,DEN,False,True
+1992,1992-02-09,West,thorpot01,Otis Thorpe,HOU,False,True
+1992,1992-02-09,East,jordami01,Michael Jordan,CHI,True,True
+1992,1992-02-09,East,thomais01,Isiah Thomas,DET,True,True
+1992,1992-02-09,East,barklch01,Charles Barkley,PHI,True,True
+1992,1992-02-09,East,pippesc01,Scottie Pippen,CHI,True,True
+1992,1992-02-09,East,ewingpa01,Patrick Ewing,NYK,True,True
+1992,1992-02-09,East,rodmade01,Dennis Rodman,DET,False,True
+1992,1992-02-09,East,dumarjo01,Joe Dumars,DET,False,True
+1992,1992-02-09,East,lewisre01,Reggie Lewis,BOS,False,True
+1992,1992-02-09,East,daughbr01,Brad Daugherty,CLE,False,True
+1992,1992-02-09,East,pricema01,Mark Price,CLE,False,True
+1992,1992-02-09,East,adamsmi01,Michael Adams,WSB,False,True
+1992,1992-02-09,East,willike02,Kevin Willis,ATL,False,True
+1992,1992-02-09,East,birdla01,Larry Bird,,,False
+1992,1992-02-09,East,wilkido01,Dominique Wilkins,,,False
+1993,1993-02-21,West,malonka01,Karl Malone,UTA,True,True
+1993,1993-02-21,West,barklch01,Charles Barkley,PHO,True,True
+1993,1993-02-21,West,stockjo01,John Stockton,UTA,True,True
+1993,1993-02-21,West,robinda01,David Robinson,SAS,True,True
+1993,1993-02-21,West,drexlcl01,Clyde Drexler,POR,True,True
+1993,1993-02-21,West,majerda01,Dan Majerle,PHO,False,True
+1993,1993-02-21,West,hardati01,Tim Hardaway,GSW,False,True
+1993,1993-02-21,West,olajuha01,Hakeem Olajuwon,HOU,False,True
+1993,1993-02-21,West,portete01,Terry Porter,POR,False,True
+1993,1993-02-21,West,mannida01,Danny Manning,LAC,False,True
+1993,1993-02-21,West,elliose01,Sean Elliott,SAS,False,True
+1993,1993-02-21,West,kempsh01,Shawn Kemp,SEA,False,True
+1993,1993-02-21,East,jordami01,Michael Jordan,CHI,True,True
+1993,1993-02-21,East,thomais01,Isiah Thomas,DET,True,True
+1993,1993-02-21,East,pippesc01,Scottie Pippen,CHI,True,True
+1993,1993-02-21,East,onealsh01,Shaquille O'Neal,ORL,True,True
+1993,1993-02-21,East,johnsla02,Larry Johnson,CHH,True,True
+1993,1993-02-21,East,ewingpa01,Patrick Ewing,NYK,False,True
+1993,1993-02-21,East,pricema01,Mark Price,CLE,False,True
+1993,1993-02-21,East,daughbr01,Brad Daugherty,CLE,False,True
+1993,1993-02-21,East,wilkido01,Dominique Wilkins,ATL,False,True
+1993,1993-02-21,East,dumarjo01,Joe Dumars,DET,False,True
+1993,1993-02-21,East,schrede01,Detlef Schrempf,IND,False,True
+1993,1993-02-21,East,nancela01,Larry Nance,CLE,False,True
+1993,1993-02-21,West,mullich01,Chris Mullin,,,False
+1993,1993-02-21,West,richmmi01,Mitch Richmond,,,False
+1994,1994-02-13,East,pippesc01,Scottie Pippen,CHI,True,True
+1994,1994-02-13,East,onealsh01,Shaquille O'Neal,ORL,True,True
+1994,1994-02-13,East,armstbj01,B.J. Armstrong,CHI,True,True
+1994,1994-02-13,East,colemde01,Derrick Coleman,NJN,True,True
+1994,1994-02-13,East,anderke01,Kenny Anderson,NJN,True,True
+1994,1994-02-13,East,ewingpa01,Patrick Ewing,NYK,False,True
+1994,1994-02-13,East,pricema01,Mark Price,CLE,False,True
+1994,1994-02-13,East,starkjo01,John Starks,NYK,False,True
+1994,1994-02-13,East,wilkido01,Dominique Wilkins,ATL,False,True
+1994,1994-02-13,East,grantho01,Horace Grant,CHI,False,True
+1994,1994-02-13,East,blaylmo01,Mookie Blaylock,ATL,False,True
+1994,1994-02-13,East,oaklech01,Charles Oakley,NYK,False,True
+1994,1994-02-13,West,olajuha01,Hakeem Olajuwon,HOU,True,True
+1994,1994-02-13,West,richmmi01,Mitch Richmond,SAC,True,True
+1994,1994-02-13,West,kempsh01,Shawn Kemp,SEA,True,True
+1994,1994-02-13,West,malonka01,Karl Malone,UTA,True,True
+1994,1994-02-13,West,drexlcl01,Clyde Drexler,POR,True,True
+1994,1994-02-13,West,stockjo01,John Stockton,UTA,False,True
+1994,1994-02-13,West,robinda01,David Robinson,SAS,False,True
+1994,1994-02-13,West,robincl02,Clifford Robinson,POR,False,True
+1994,1994-02-13,West,mannida01,Danny Manning,LAC,False,True
+1994,1994-02-13,West,paytoga01,Gary Payton,SEA,False,True
+1994,1994-02-13,West,sprewla01,Latrell Sprewell,GSW,False,True
+1994,1994-02-13,West,johnske02,Kevin Johnson,PHO,False,True
+1994,1994-02-13,East,mournal01,Alonzo Mourning,,,False
+1994,1994-02-13,West,barklch01,Charles Barkley,,,False
+1995,1995-02-12,West,olajuha01,Hakeem Olajuwon,HOU,True,True
+1995,1995-02-12,West,barklch01,Charles Barkley,PHO,True,True
+1995,1995-02-12,West,kempsh01,Shawn Kemp,SEA,True,True
+1995,1995-02-12,West,sprewla01,Latrell Sprewell,GSW,True,True
+1995,1995-02-12,West,majerda01,Dan Majerle,PHO,True,True
+1995,1995-02-12,West,paytoga01,Gary Payton,SEA,False,True
+1995,1995-02-12,West,richmmi01,Mitch Richmond,SAC,False,True
+1995,1995-02-12,West,mutomdi01,Dikembe Mutombo,DEN,False,True
+1995,1995-02-12,West,schrede01,Detlef Schrempf,SEA,False,True
+1995,1995-02-12,West,malonka01,Karl Malone,UTA,False,True
+1995,1995-02-12,West,robinda01,David Robinson,SAS,False,True
+1995,1995-02-12,West,stockjo01,John Stockton,UTA,False,True
+1995,1995-02-12,East,hardaan01,Anfernee Hardaway,ORL,True,True
+1995,1995-02-12,East,pippesc01,Scottie Pippen,CHI,True,True
+1995,1995-02-12,East,onealsh01,Shaquille O'Neal,ORL,True,True
+1995,1995-02-12,East,millere01,Reggie Miller,IND,True,True
+1995,1995-02-12,East,hillgr01,Grant Hill,DET,True,True
+1995,1995-02-12,East,ewingpa01,Patrick Ewing,NYK,False,True
+1995,1995-02-12,East,dumarjo01,Joe Dumars,DET,False,True
+1995,1995-02-12,East,johnsla02,Larry Johnson,CHH,False,True
+1995,1995-02-12,East,mournal01,Alonzo Mourning,CHH,False,True
+1995,1995-02-12,East,barroda01,Dana Barros,PHI,False,True
+1995,1995-02-12,East,bakervi01,Vin Baker,MIL,False,True
+1995,1995-02-12,East,hillty01,Tyrone Hill,CLE,False,True
+1995,1995-02-12,West,cebalce01,Cedric Ceballos,,,False
+1996,1996-02-11,East,hardaan01,Anfernee Hardaway,ORL,True,True
+1996,1996-02-11,East,onealsh01,Shaquille O'Neal,ORL,True,True
+1996,1996-02-11,East,hillgr01,Grant Hill,DET,True,True
+1996,1996-02-11,East,pippesc01,Scottie Pippen,CHI,True,True
+1996,1996-02-11,East,jordami01,Michael Jordan,CHI,True,True
+1996,1996-02-11,East,brandte01,Terrell Brandon,CLE,False,True
+1996,1996-02-11,East,millere01,Reggie Miller,IND,False,True
+1996,1996-02-11,East,howarju01,Juwan Howard,WSB,False,True
+1996,1996-02-11,East,ricegl01,Glen Rice,CHH,False,True
+1996,1996-02-11,East,bakervi01,Vin Baker,MIL,False,True
+1996,1996-02-11,East,mournal01,Alonzo Mourning,MIA,False,True
+1996,1996-02-11,East,ewingpa01,Patrick Ewing,NYK,False,True
+1996,1996-02-11,West,kempsh01,Shawn Kemp,SEA,True,True
+1996,1996-02-11,West,kiddja01,Jason Kidd,DAL,True,True
+1996,1996-02-11,West,drexlcl01,Clyde Drexler,HOU,True,True
+1996,1996-02-11,West,barklch01,Charles Barkley,PHO,True,True
+1996,1996-02-11,West,olajuha01,Hakeem Olajuwon,HOU,True,True
+1996,1996-02-11,West,paytoga01,Gary Payton,SEA,False,True
+1996,1996-02-11,West,richmmi01,Mitch Richmond,SAC,False,True
+1996,1996-02-11,West,robinda01,David Robinson,SAS,False,True
+1996,1996-02-11,West,elliose01,Sean Elliott,SAS,False,True
+1996,1996-02-11,West,malonka01,Karl Malone,UTA,False,True
+1996,1996-02-11,West,stockjo01,John Stockton,UTA,False,True
+1996,1996-02-11,West,mutomdi01,Dikembe Mutombo,DEN,False,True
+1997,1997-02-09,East,jordami01,Michael Jordan,CHI,True,True
+1997,1997-02-09,East,pippesc01,Scottie Pippen,CHI,True,True
+1997,1997-02-09,East,hardaan01,Anfernee Hardaway,ORL,True,True
+1997,1997-02-09,East,hillgr01,Grant Hill,DET,True,True
+1997,1997-02-09,East,mutomdi01,Dikembe Mutombo,ATL,True,True
+1997,1997-02-09,East,ricegl01,Glen Rice,CHH,False,True
+1997,1997-02-09,East,bakervi01,Vin Baker,MIL,False,True
+1997,1997-02-09,East,laettch01,Christian Laettner,ATL,False,True
+1997,1997-02-09,East,brandte01,Terrell Brandon,CLE,False,True
+1997,1997-02-09,East,hardati01,Tim Hardaway,MIA,False,True
+1997,1997-02-09,East,webbech01,Chris Webber,WSB,False,True
+1997,1997-02-09,East,dumarjo01,Joe Dumars,DET,False,True
+1997,1997-02-09,West,paytoga01,Gary Payton,SEA,True,True
+1997,1997-02-09,West,stockjo01,John Stockton,UTA,True,True
+1997,1997-02-09,West,olajuha01,Hakeem Olajuwon,HOU,True,True
+1997,1997-02-09,West,malonka01,Karl Malone,UTA,True,True
+1997,1997-02-09,West,kempsh01,Shawn Kemp,SEA,True,True
+1997,1997-02-09,West,sprewla01,Latrell Sprewell,GSW,False,True
+1997,1997-02-09,West,richmmi01,Mitch Richmond,SAC,False,True
+1997,1997-02-09,West,schrede01,Detlef Schrempf,SEA,False,True
+1997,1997-02-09,West,guglito01,Tom Gugliotta,MIN,False,True
+1997,1997-02-09,West,garneke01,Kevin Garnett,MIN,False,True
+1997,1997-02-09,West,jonesed02,Eddie Jones,LAL,False,True
+1997,1997-02-09,West,gatlich01,Chris Gatling,DAL,False,True
+1997,1997-02-09,East,ewingpa01,Patrick Ewing,,,False
+1997,1997-02-09,East,mournal01,Alonzo Mourning,,,False
+1997,1997-02-09,West,barklch01,Charles Barkley,,,False
+1997,1997-02-09,West,drexlcl01,Clyde Drexler,,,False
+1997,1997-02-09,West,onealsh01,Shaquille O'Neal,,,False
+1998,1998-02-08,East,jordami01,Michael Jordan,CHI,True,True
+1998,1998-02-08,East,hillgr01,Grant Hill,DET,True,True
+1998,1998-02-08,East,kempsh01,Shawn Kemp,CLE,True,True
+1998,1998-02-08,East,mutomdi01,Dikembe Mutombo,ATL,True,True
+1998,1998-02-08,East,hardaan01,Anfernee Hardaway,ORL,True,True
+1998,1998-02-08,East,smitsri01,Rik Smits,IND,False,True
+1998,1998-02-08,East,millere01,Reggie Miller,IND,False,True
+1998,1998-02-08,East,willija01,Jayson Williams,NJN,False,True
+1998,1998-02-08,East,hardati01,Tim Hardaway,MIA,False,True
+1998,1998-02-08,East,ricegl01,Glen Rice,CHH,False,True
+1998,1998-02-08,East,smithst01,Steve Smith,ATL,False,True
+1998,1998-02-08,East,walkean02,Antoine Walker,BOS,False,True
+1998,1998-02-08,West,paytoga01,Gary Payton,SEA,True,True
+1998,1998-02-08,West,bryanko01,Kobe Bryant,LAL,True,True
+1998,1998-02-08,West,garneke01,Kevin Garnett,MIN,True,True
+1998,1998-02-08,West,onealsh01,Shaquille O'Neal,LAL,True,True
+1998,1998-02-08,West,malonka01,Karl Malone,UTA,True,True
+1998,1998-02-08,West,jonesed02,Eddie Jones,LAL,False,True
+1998,1998-02-08,West,robinda01,David Robinson,SAS,False,True
+1998,1998-02-08,West,bakervi01,Vin Baker,SEA,False,True
+1998,1998-02-08,West,vanexni01,Nick Van Exel,LAL,False,True
+1998,1998-02-08,West,kiddja01,Jason Kidd,PHO,False,True
+1998,1998-02-08,West,richmmi01,Mitch Richmond,SAC,False,True
+1998,1998-02-08,West,duncati01,Tim Duncan,SAS,False,True
+2000,2000-02-13,West,garneke01,Kevin Garnett,MIN,True,True
+2000,2000-02-13,West,kiddja01,Jason Kidd,PHO,True,True
+2000,2000-02-13,West,duncati01,Tim Duncan,SAS,True,True
+2000,2000-02-13,West,bryanko01,Kobe Bryant,LAL,True,True
+2000,2000-02-13,West,onealsh01,Shaquille O'Neal,LAL,True,True
+2000,2000-02-13,West,wallara01,Rasheed Wallace,POR,False,True
+2000,2000-02-13,West,paytoga01,Gary Payton,SEA,False,True
+2000,2000-02-13,West,webbech01,Chris Webber,SAC,False,True
+2000,2000-02-13,West,stockjo01,John Stockton,UTA,False,True
+2000,2000-02-13,West,finlemi01,Michael Finley,DAL,False,True
+2000,2000-02-13,West,robinda01,David Robinson,SAS,False,True
+2000,2000-02-13,West,malonka01,Karl Malone,UTA,False,True
+2000,2000-02-13,East,iversal01,Allen Iverson,PHI,True,True
+2000,2000-02-13,East,cartevi01,Vince Carter,TOR,True,True
+2000,2000-02-13,East,mournal01,Alonzo Mourning,MIA,True,True
+2000,2000-02-13,East,jonesed02,Eddie Jones,CHH,True,True
+2000,2000-02-13,East,hillgr01,Grant Hill,DET,True,True
+2000,2000-02-13,East,millere01,Reggie Miller,IND,False,True
+2000,2000-02-13,East,houstal01,Allan Houston,NYK,False,True
+2000,2000-02-13,East,allenra02,Ray Allen,MIL,False,True
+2000,2000-02-13,East,robingl01,Glenn Robinson,MIL,False,True
+2000,2000-02-13,East,mutomdi01,Dikembe Mutombo,ATL,False,True
+2000,2000-02-13,East,stackje01,Jerry Stackhouse,DET,False,True
+2000,2000-02-13,East,davisda01,Dale Davis,IND,False,True
+2001,2001-02-11,East,iversal01,Allen Iverson,PHI,True,True
+2001,2001-02-11,East,cartevi01,Vince Carter,TOR,True,True
+2001,2001-02-11,East,mcgratr01,Tracy McGrady,ORL,True,True
+2001,2001-02-11,East,davisan01,Antonio Davis,TOR,True,True
+2001,2001-02-11,East,masonan01,Anthony Mason,MIA,True,True
+2001,2001-02-11,East,mutomdi01,Dikembe Mutombo,ATL,False,True
+2001,2001-02-11,East,allenra02,Ray Allen,MIL,False,True
+2001,2001-02-11,East,marbust01,Stephon Marbury,NJN,False,True
+2001,2001-02-11,East,robingl01,Glenn Robinson,MIL,False,True
+2001,2001-02-11,East,sprewla01,Latrell Sprewell,NYK,False,True
+2001,2001-02-11,East,stackje01,Jerry Stackhouse,DET,False,True
+2001,2001-02-11,East,houstal01,Allan Houston,NYK,False,True
+2001,2001-02-11,West,bryanko01,Kobe Bryant,LAL,True,True
+2001,2001-02-11,West,kiddja01,Jason Kidd,PHO,True,True
+2001,2001-02-11,West,webbech01,Chris Webber,SAC,True,True
+2001,2001-02-11,West,duncati01,Tim Duncan,SAS,True,True
+2001,2001-02-11,West,garneke01,Kevin Garnett,MIN,True,True
+2001,2001-02-11,West,wallara01,Rasheed Wallace,POR,False,True
+2001,2001-02-11,West,finlemi01,Michael Finley,DAL,False,True
+2001,2001-02-11,West,paytoga01,Gary Payton,SEA,False,True
+2001,2001-02-11,West,mcdyean01,Antonio McDyess,DEN,False,True
+2001,2001-02-11,West,robinda01,David Robinson,SAS,False,True
+2001,2001-02-11,West,divacvl01,Vlade Divac,SAC,False,True
+2001,2001-02-11,West,malonka01,Karl Malone,UTA,False,True
+2001,2001-02-11,East,hillgr01,Grant Hill,,,False
+2001,2001-02-11,East,mournal01,Alonzo Mourning,,,False
+2001,2001-02-11,East,ratlith01,Theo Ratliff,,,False
+2001,2001-02-11,West,onealsh01,Shaquille O'Neal,,,False
+2002,2002-02-10,West,bryanko01,Kobe Bryant,LAL,True,True
+2002,2002-02-10,West,duncati01,Tim Duncan,SAS,True,True
+2002,2002-02-10,West,garneke01,Kevin Garnett,MIN,True,True
+2002,2002-02-10,West,webbech01,Chris Webber,SAC,True,True
+2002,2002-02-10,West,francst01,Steve Francis,HOU,True,True
+2002,2002-02-10,West,nowitdi01,Dirk Nowitzki,DAL,False,True
+2002,2002-02-10,West,nashst01,Steve Nash,DAL,False,True
+2002,2002-02-10,West,paytoga01,Gary Payton,SEA,False,True
+2002,2002-02-10,West,brandel01,Elton Brand,LAC,False,True
+2002,2002-02-10,West,stojape01,Peja Stojaković,SAC,False,True
+2002,2002-02-10,West,szczewa02,Wally Szczerbiak,MIN,False,True
+2002,2002-02-10,East,iversal01,Allen Iverson,PHI,True,True
+2002,2002-02-10,East,jordami01,Michael Jordan,WAS,True,True
+2002,2002-02-10,East,mutomdi01,Dikembe Mutombo,PHI,True,True
+2002,2002-02-10,East,kiddja01,Jason Kidd,NJN,True,True
+2002,2002-02-10,East,walkean02,Antoine Walker,BOS,True,True
+2002,2002-02-10,East,allenra02,Ray Allen,MIL,False,True
+2002,2002-02-10,East,mcgratr01,Tracy McGrady,ORL,False,True
+2002,2002-02-10,East,piercpa01,Paul Pierce,BOS,False,True
+2002,2002-02-10,East,abdursh01,Shareef Abdur-Rahim,ATL,False,True
+2002,2002-02-10,East,onealje01,Jermaine O'Neal,IND,False,True
+2002,2002-02-10,East,mournal01,Alonzo Mourning,MIA,False,True
+2002,2002-02-10,East,davisba01,Baron Davis,CHH,False,True
+2002,2002-02-10,East,cartevi01,Vince Carter,,,False
+2002,2002-02-10,West,malonka01,Karl Malone,,,False
+2002,2002-02-10,West,onealsh01,Shaquille O'Neal,,,False
+2003,2003-02-09,West,garneke01,Kevin Garnett,MIN,True,True
+2003,2003-02-09,West,duncati01,Tim Duncan,SAS,True,True
+2003,2003-02-09,West,bryanko01,Kobe Bryant,LAL,True,True
+2003,2003-02-09,West,francst01,Steve Francis,HOU,True,True
+2003,2003-02-09,West,mingya01,Yao Ming,HOU,True,True
+2003,2003-02-09,West,onealsh01,Shaquille O'Neal,LAL,False,True
+2003,2003-02-09,West,mariosh01,Shawn Marion,PHO,False,True
+2003,2003-02-09,West,nowitdi01,Dirk Nowitzki,DAL,False,True
+2003,2003-02-09,West,nashst01,Steve Nash,DAL,False,True
+2003,2003-02-09,West,paytoga01,Gary Payton,SEA,False,True
+2003,2003-02-09,West,marbust01,Stephon Marbury,PHO,False,True
+2003,2003-02-09,West,stojape01,Peja Stojaković,SAC,False,True
+2003,2003-02-09,East,iversal01,Allen Iverson,PHI,True,True
+2003,2003-02-09,East,mcgratr01,Tracy McGrady,ORL,True,True
+2003,2003-02-09,East,jordami01,Michael Jordan,WAS,True,True
+2003,2003-02-09,East,onealje01,Jermaine O'Neal,IND,True,True
+2003,2003-02-09,East,wallabe01,Ben Wallace,DET,True,True
+2003,2003-02-09,East,kiddja01,Jason Kidd,NJN,False,True
+2003,2003-02-09,East,cartevi01,Vince Carter,TOR,False,True
+2003,2003-02-09,East,piercpa01,Paul Pierce,BOS,False,True
+2003,2003-02-09,East,millebr01,Brad Miller,IND,False,True
+2003,2003-02-09,East,mashbja01,Jamal Mashburn,NOH,False,True
+2003,2003-02-09,East,walkean02,Antoine Walker,BOS,False,True
+2003,2003-02-09,East,ilgauzy01,Zydrunas Ilgauskas,CLE,False,True
+2003,2003-02-09,West,webbech01,Chris Webber,,,False
+2004,2004-02-15,West,bryanko01,Kobe Bryant,LAL,True,True
+2004,2004-02-15,West,garneke01,Kevin Garnett,MIN,True,True
+2004,2004-02-15,West,duncati01,Tim Duncan,SAS,True,True
+2004,2004-02-15,West,francst01,Steve Francis,HOU,True,True
+2004,2004-02-15,West,mingya01,Yao Ming,HOU,True,True
+2004,2004-02-15,West,allenra02,Ray Allen,SEA,False,True
+2004,2004-02-15,West,onealsh01,Shaquille O'Neal,LAL,False,True
+2004,2004-02-15,West,cassesa01,Sam Cassell,MIN,False,True
+2004,2004-02-15,West,stojape01,Peja Stojaković,SAC,False,True
+2004,2004-02-15,West,nowitdi01,Dirk Nowitzki,DAL,False,True
+2004,2004-02-15,West,kirilan01,Andrei Kirilenko,UTA,False,True
+2004,2004-02-15,West,millebr01,Brad Miller,SAC,False,True
+2004,2004-02-15,East,onealje01,Jermaine O'Neal,IND,True,True
+2004,2004-02-15,East,iversal01,Allen Iverson,PHI,True,True
+2004,2004-02-15,East,wallabe01,Ben Wallace,DET,True,True
+2004,2004-02-15,East,mcgratr01,Tracy McGrady,ORL,True,True
+2004,2004-02-15,East,cartevi01,Vince Carter,TOR,True,True
+2004,2004-02-15,East,martike01,Kenyon Martin,NJN,False,True
+2004,2004-02-15,East,kiddja01,Jason Kidd,NJN,False,True
+2004,2004-02-15,East,magloja01,Jamaal Magloire,NOH,False,True
+2004,2004-02-15,East,artesro01,Metta World Peace,IND,False,True
+2004,2004-02-15,East,davisba01,Baron Davis,NOH,False,True
+2004,2004-02-15,East,reddmi01,Michael Redd,MIL,False,True
+2004,2004-02-15,East,piercpa01,Paul Pierce,BOS,False,True
+2005,2005-02-20,East,iversal01,Allen Iverson,PHI,True,True
+2005,2005-02-20,East,jamesle01,LeBron James,CLE,True,True
+2005,2005-02-20,East,onealsh01,Shaquille O'Neal,MIA,True,True
+2005,2005-02-20,East,cartevi01,Vince Carter,NJN,True,True
+2005,2005-02-20,East,hillgr01,Grant Hill,ORL,True,True
+2005,2005-02-20,East,wadedw01,Dwyane Wade,MIA,False,True
+2005,2005-02-20,East,onealje01,Jermaine O'Neal,IND,False,True
+2005,2005-02-20,East,ilgauzy01,Zydrunas Ilgauskas,CLE,False,True
+2005,2005-02-20,East,piercpa01,Paul Pierce,BOS,False,True
+2005,2005-02-20,East,arenagi01,Gilbert Arenas,WAS,False,True
+2005,2005-02-20,East,wallabe01,Ben Wallace,DET,False,True
+2005,2005-02-20,East,jamisan01,Antawn Jamison,WAS,False,True
+2005,2005-02-20,West,bryanko01,Kobe Bryant,LAL,True,True
+2005,2005-02-20,West,mcgratr01,Tracy McGrady,HOU,True,True
+2005,2005-02-20,West,mingya01,Yao Ming,HOU,True,True
+2005,2005-02-20,West,duncati01,Tim Duncan,SAS,True,True
+2005,2005-02-20,West,garneke01,Kevin Garnett,MIN,True,True
+2005,2005-02-20,West,allenra02,Ray Allen,SEA,False,True
+2005,2005-02-20,West,ginobma01,Manu Ginóbili,SAS,False,True
+2005,2005-02-20,West,nowitdi01,Dirk Nowitzki,DAL,False,True
+2005,2005-02-20,West,stoudam01,Amar'e Stoudemire,PHO,False,True
+2005,2005-02-20,West,nashst01,Steve Nash,PHO,False,True
+2005,2005-02-20,West,mariosh01,Shawn Marion,PHO,False,True
+2005,2005-02-20,West,lewisra02,Rashard Lewis,SEA,False,True
+2006,2006-02-19,East,wadedw01,Dwyane Wade,MIA,True,True
+2006,2006-02-19,East,jamesle01,LeBron James,CLE,True,True
+2006,2006-02-19,East,iversal01,Allen Iverson,PHI,True,True
+2006,2006-02-19,East,onealsh01,Shaquille O'Neal,MIA,True,True
+2006,2006-02-19,East,cartevi01,Vince Carter,NJN,True,True
+2006,2006-02-19,East,wallabe01,Ben Wallace,DET,False,True
+2006,2006-02-19,East,wallara01,Rasheed Wallace,DET,False,True
+2006,2006-02-19,East,boshch01,Chris Bosh,TOR,False,True
+2006,2006-02-19,East,billuch01,Chauncey Billups,DET,False,True
+2006,2006-02-19,East,piercpa01,Paul Pierce,BOS,False,True
+2006,2006-02-19,East,hamilri01,Richard Hamilton,DET,False,True
+2006,2006-02-19,East,arenagi01,Gilbert Arenas,WAS,False,True
+2006,2006-02-19,West,nashst01,Steve Nash,PHO,True,True
+2006,2006-02-19,West,mcgratr01,Tracy McGrady,HOU,True,True
+2006,2006-02-19,West,bryanko01,Kobe Bryant,LAL,True,True
+2006,2006-02-19,West,duncati01,Tim Duncan,SAS,True,True
+2006,2006-02-19,West,mingya01,Yao Ming,HOU,True,True
+2006,2006-02-19,West,parketo01,Tony Parker,SAS,False,True
+2006,2006-02-19,West,allenra02,Ray Allen,SEA,False,True
+2006,2006-02-19,West,mariosh01,Shawn Marion,PHO,False,True
+2006,2006-02-19,West,brandel01,Elton Brand,LAC,False,True
+2006,2006-02-19,West,garneke01,Kevin Garnett,MIN,False,True
+2006,2006-02-19,West,nowitdi01,Dirk Nowitzki,DAL,False,True
+2006,2006-02-19,West,gasolpa01,Pau Gasol,MEM,False,True
+2006,2006-02-19,East,onealje01,Jermaine O'Neal,,,False
+2007,2007-02-18,West,bryanko01,Kobe Bryant,LAL,True,True
+2007,2007-02-18,West,mcgratr01,Tracy McGrady,HOU,True,True
+2007,2007-02-18,West,nowitdi01,Dirk Nowitzki,DAL,True,True
+2007,2007-02-18,West,duncati01,Tim Duncan,SAS,True,True
+2007,2007-02-18,West,garneke01,Kevin Garnett,MIN,True,True
+2007,2007-02-18,West,anthoca01,Carmelo Anthony,DEN,False,True
+2007,2007-02-18,West,parketo01,Tony Parker,SAS,False,True
+2007,2007-02-18,West,mariosh01,Shawn Marion,PHO,False,True
+2007,2007-02-18,West,allenra02,Ray Allen,SEA,False,True
+2007,2007-02-18,West,stoudam01,Amar'e Stoudemire,PHO,False,True
+2007,2007-02-18,West,howarjo01,Josh Howard,DAL,False,True
+2007,2007-02-18,West,okurme01,Mehmet Okur,UTA,False,True
+2007,2007-02-18,East,jamesle01,LeBron James,CLE,True,True
+2007,2007-02-18,East,wadedw01,Dwyane Wade,MIA,True,True
+2007,2007-02-18,East,boshch01,Chris Bosh,TOR,True,True
+2007,2007-02-18,East,arenagi01,Gilbert Arenas,WAS,True,True
+2007,2007-02-18,East,onealsh01,Shaquille O'Neal,MIA,True,True
+2007,2007-02-18,East,onealje01,Jermaine O'Neal,IND,False,True
+2007,2007-02-18,East,howardw01,Dwight Howard,ORL,False,True
+2007,2007-02-18,East,johnsjo02,Joe Johnson,ATL,False,True
+2007,2007-02-18,East,billuch01,Chauncey Billups,DET,False,True
+2007,2007-02-18,East,cartevi01,Vince Carter,NJN,False,True
+2007,2007-02-18,East,butleca01,Caron Butler,WAS,False,True
+2007,2007-02-18,East,hamilri01,Richard Hamilton,DET,False,True
+2007,2007-02-18,East,kiddja01,Jason Kidd,,,False
+2007,2007-02-18,West,boozeca01,Carlos Boozer,,,False
+2007,2007-02-18,West,iversal01,Allen Iverson,,,False
+2007,2007-02-18,West,mingya01,Yao Ming,,,False
+2007,2007-02-18,West,nashst01,Steve Nash,,,False
+2008,2008-02-17,East,howardw01,Dwight Howard,ORL,True,True
+2008,2008-02-17,East,jamesle01,LeBron James,CLE,True,True
+2008,2008-02-17,East,kiddja01,Jason Kidd,NJN,True,True
+2008,2008-02-17,East,wadedw01,Dwyane Wade,MIA,True,True
+2008,2008-02-17,East,boshch01,Chris Bosh,TOR,True,True
+2008,2008-02-17,East,allenra02,Ray Allen,BOS,False,True
+2008,2008-02-17,East,billuch01,Chauncey Billups,DET,False,True
+2008,2008-02-17,East,hamilri01,Richard Hamilton,DET,False,True
+2008,2008-02-17,East,wallara01,Rasheed Wallace,DET,False,True
+2008,2008-02-17,East,johnsjo02,Joe Johnson,ATL,False,True
+2008,2008-02-17,East,piercpa01,Paul Pierce,BOS,False,True
+2008,2008-02-17,East,jamisan01,Antawn Jamison,WAS,False,True
+2008,2008-02-17,West,duncati01,Tim Duncan,SAS,True,True
+2008,2008-02-17,West,anthoca01,Carmelo Anthony,DEN,True,True
+2008,2008-02-17,West,iversal01,Allen Iverson,DEN,True,True
+2008,2008-02-17,West,mingya01,Yao Ming,HOU,True,True
+2008,2008-02-17,West,bryanko01,Kobe Bryant,LAL,True,True
+2008,2008-02-17,West,roybr01,Brandon Roy,POR,False,True
+2008,2008-02-17,West,paulch01,Chris Paul,NOH,False,True
+2008,2008-02-17,West,nowitdi01,Dirk Nowitzki,DAL,False,True
+2008,2008-02-17,West,stoudam01,Amar'e Stoudemire,PHO,False,True
+2008,2008-02-17,West,nashst01,Steve Nash,PHO,False,True
+2008,2008-02-17,West,boozeca01,Carlos Boozer,UTA,False,True
+2008,2008-02-17,West,westda01,David West,NOH,False,True
+2008,2008-02-17,East,butleca01,Caron Butler,,,False
+2008,2008-02-17,East,garneke01,Kevin Garnett,,,False
+2009,2009-02-15,West,bryanko01,Kobe Bryant,LAL,True,True
+2009,2009-02-15,West,paulch01,Chris Paul,NOH,True,True
+2009,2009-02-15,West,stoudam01,Amar'e Stoudemire,PHO,True,True
+2009,2009-02-15,West,duncati01,Tim Duncan,SAS,True,True
+2009,2009-02-15,West,mingya01,Yao Ming,HOU,True,True
+2009,2009-02-15,West,roybr01,Brandon Roy,POR,False,True
+2009,2009-02-15,West,parketo01,Tony Parker,SAS,False,True
+2009,2009-02-15,West,billuch01,Chauncey Billups,DEN,False,True
+2009,2009-02-15,West,gasolpa01,Pau Gasol,LAL,False,True
+2009,2009-02-15,West,westda01,David West,NOH,False,True
+2009,2009-02-15,West,nowitdi01,Dirk Nowitzki,DAL,False,True
+2009,2009-02-15,West,onealsh01,Shaquille O'Neal,PHO,False,True
+2009,2009-02-15,East,howardw01,Dwight Howard,ORL,True,True
+2009,2009-02-15,East,jamesle01,LeBron James,CLE,True,True
+2009,2009-02-15,East,wadedw01,Dwyane Wade,MIA,True,True
+2009,2009-02-15,East,garneke01,Kevin Garnett,BOS,True,True
+2009,2009-02-15,East,iversal01,Allen Iverson,DET,True,True
+2009,2009-02-15,East,johnsjo02,Joe Johnson,ATL,False,True
+2009,2009-02-15,East,lewisra02,Rashard Lewis,ORL,False,True
+2009,2009-02-15,East,piercpa01,Paul Pierce,BOS,False,True
+2009,2009-02-15,East,allenra02,Ray Allen,BOS,False,True
+2009,2009-02-15,East,harride01,Devin Harris,NJN,False,True
+2009,2009-02-15,East,willima01,Mo Williams,CLE,False,True
+2009,2009-02-15,East,grangda01,Danny Granger,IND,False,True
+2009,2009-02-15,East,boshch01,Chris Bosh,,,False
+2009,2009-02-15,East,nelsoja01,Jameer Nelson,,,False
+2010,2010-02-14,East,jamesle01,LeBron James,CLE,True,True
+2010,2010-02-14,East,wadedw01,Dwyane Wade,MIA,True,True
+2010,2010-02-14,East,howardw01,Dwight Howard,ORL,True,True
+2010,2010-02-14,East,johnsjo02,Joe Johnson,ATL,True,True
+2010,2010-02-14,East,garneke01,Kevin Garnett,BOS,True,True
+2010,2010-02-14,East,boshch01,Chris Bosh,TOR,False,True
+2010,2010-02-14,East,rondora01,Rajon Rondo,BOS,False,True
+2010,2010-02-14,East,wallage01,Gerald Wallace,CHA,False,True
+2010,2010-02-14,East,rosede01,Derrick Rose,CHI,False,True
+2010,2010-02-14,East,horfoal01,Al Horford,ATL,False,True
+2010,2010-02-14,East,leeda02,David Lee,NYK,False,True
+2010,2010-02-14,East,piercpa01,Paul Pierce,BOS,False,True
+2010,2010-02-14,West,anthoca01,Carmelo Anthony,DEN,True,True
+2010,2010-02-14,West,nowitdi01,Dirk Nowitzki,DAL,True,True
+2010,2010-02-14,West,nashst01,Steve Nash,PHO,True,True
+2010,2010-02-14,West,stoudam01,Amar'e Stoudemire,PHO,True,True
+2010,2010-02-14,West,duncati01,Tim Duncan,SAS,True,True
+2010,2010-02-14,West,willide01,Deron Williams,UTA,False,True
+2010,2010-02-14,West,billuch01,Chauncey Billups,DEN,False,True
+2010,2010-02-14,West,gasolpa01,Pau Gasol,LAL,False,True
+2010,2010-02-14,West,duranke01,Kevin Durant,OKC,False,True
+2010,2010-02-14,West,randoza01,Zach Randolph,MEM,False,True
+2010,2010-02-14,West,kamanch01,Chris Kaman,LAC,False,True
+2010,2010-02-14,West,kiddja01,Jason Kidd,DAL,False,True
+2010,2010-02-14,East,iversal01,Allen Iverson,,,False
+2010,2010-02-14,West,bryanko01,Kobe Bryant,,,False
+2010,2010-02-14,West,paulch01,Chris Paul,,,False
+2010,2010-02-14,West,roybr01,Brandon Roy,,,False
+2011,2011-02-20,West,duranke01,Kevin Durant,OKC,True,True
+2011,2011-02-20,West,bryanko01,Kobe Bryant,LAL,True,True
+2011,2011-02-20,West,paulch01,Chris Paul,NOH,True,True
+2011,2011-02-20,West,anthoca01,Carmelo Anthony,DEN,True,True
+2011,2011-02-20,West,duncati01,Tim Duncan,SAS,True,True
+2011,2011-02-20,West,gasolpa01,Pau Gasol,LAL,False,True
+2011,2011-02-20,West,ginobma01,Manu Ginóbili,SAS,False,True
+2011,2011-02-20,West,willide01,Deron Williams,UTA,False,True
+2011,2011-02-20,West,griffbl01,Blake Griffin,LAC,False,True
+2011,2011-02-20,West,nowitdi01,Dirk Nowitzki,DAL,False,True
+2011,2011-02-20,West,westbru01,Russell Westbrook,OKC,False,True
+2011,2011-02-20,West,loveke01,Kevin Love,MIN,False,True
+2011,2011-02-20,East,jamesle01,LeBron James,MIA,True,True
+2011,2011-02-20,East,rosede01,Derrick Rose,CHI,True,True
+2011,2011-02-20,East,stoudam01,Amar'e Stoudemire,NYK,True,True
+2011,2011-02-20,East,howardw01,Dwight Howard,ORL,True,True
+2011,2011-02-20,East,wadedw01,Dwyane Wade,MIA,True,True
+2011,2011-02-20,East,boshch01,Chris Bosh,MIA,False,True
+2011,2011-02-20,East,rondora01,Rajon Rondo,BOS,False,True
+2011,2011-02-20,East,johnsjo02,Joe Johnson,ATL,False,True
+2011,2011-02-20,East,allenra02,Ray Allen,BOS,False,True
+2011,2011-02-20,East,piercpa01,Paul Pierce,BOS,False,True
+2011,2011-02-20,East,horfoal01,Al Horford,ATL,False,True
+2011,2011-02-20,East,garneke01,Kevin Garnett,BOS,False,True
+2011,2011-02-20,West,mingya01,Yao Ming,,,False
+2012,2012-02-26,West,duranke01,Kevin Durant,OKC,True,True
+2012,2012-02-26,West,bryanko01,Kobe Bryant,LAL,True,True
+2012,2012-02-26,West,griffbl01,Blake Griffin,LAC,True,True
+2012,2012-02-26,West,paulch01,Chris Paul,LAC,True,True
+2012,2012-02-26,West,bynuman01,Andrew Bynum,LAL,True,True
+2012,2012-02-26,West,westbru01,Russell Westbrook,OKC,False,True
+2012,2012-02-26,West,loveke01,Kevin Love,MIN,False,True
+2012,2012-02-26,West,nowitdi01,Dirk Nowitzki,DAL,False,True
+2012,2012-02-26,West,gasolma01,Marc Gasol,MEM,False,True
+2012,2012-02-26,West,parketo01,Tony Parker,SAS,False,True
+2012,2012-02-26,West,aldrila01,LaMarcus Aldridge,POR,False,True
+2012,2012-02-26,West,nashst01,Steve Nash,PHO,False,True
+2012,2012-02-26,East,wadedw01,Dwyane Wade,MIA,True,True
+2012,2012-02-26,East,jamesle01,LeBron James,MIA,True,True
+2012,2012-02-26,East,howardw01,Dwight Howard,ORL,True,True
+2012,2012-02-26,East,anthoca01,Carmelo Anthony,NYK,True,True
+2012,2012-02-26,East,rosede01,Derrick Rose,CHI,True,True
+2012,2012-02-26,East,boshch01,Chris Bosh,MIA,False,True
+2012,2012-02-26,East,willide01,Deron Williams,NJN,False,True
+2012,2012-02-26,East,rondora01,Rajon Rondo,BOS,False,True
+2012,2012-02-26,East,iguodan01,Andre Iguodala,PHI,False,True
+2012,2012-02-26,East,piercpa01,Paul Pierce,BOS,False,True
+2012,2012-02-26,East,hibbero01,Roy Hibbert,IND,False,True
+2012,2012-02-26,East,denglu01,Luol Deng,CHI,False,True
+2012,2012-02-26,East,johnsjo02,Joe Johnson,,,False
+2013,2013-02-17,West,duranke01,Kevin Durant,OKC,True,True
+2013,2013-02-17,West,bryanko01,Kobe Bryant,LAL,True,True
+2013,2013-02-17,West,griffbl01,Blake Griffin,LAC,True,True
+2013,2013-02-17,West,paulch01,Chris Paul,LAC,True,True
+2013,2013-02-17,West,howardw01,Dwight Howard,LAL,True,True
+2013,2013-02-17,West,hardeja01,James Harden,HOU,False,True
+2013,2013-02-17,West,parketo01,Tony Parker,SAS,False,True
+2013,2013-02-17,West,westbru01,Russell Westbrook,OKC,False,True
+2013,2013-02-17,West,leeda02,David Lee,GSW,False,True
+2013,2013-02-17,West,randoza01,Zach Randolph,MEM,False,True
+2013,2013-02-17,West,aldrila01,LaMarcus Aldridge,POR,False,True
+2013,2013-02-17,West,duncati01,Tim Duncan,SAS,False,True
+2013,2013-02-17,East,anthoca01,Carmelo Anthony,NYK,True,True
+2013,2013-02-17,East,jamesle01,LeBron James,MIA,True,True
+2013,2013-02-17,East,wadedw01,Dwyane Wade,MIA,True,True
+2013,2013-02-17,East,boshch01,Chris Bosh,MIA,True,True
+2013,2013-02-17,East,garneke01,Kevin Garnett,BOS,True,True
+2013,2013-02-17,East,irvinky01,Kyrie Irving,CLE,False,True
+2013,2013-02-17,East,georgpa01,Paul George,IND,False,True
+2013,2013-02-17,East,denglu01,Luol Deng,CHI,False,True
+2013,2013-02-17,East,chandty01,Tyson Chandler,NYK,False,True
+2013,2013-02-17,East,noahjo01,Joakim Noah,CHI,False,True
+2013,2013-02-17,East,holidjr01,Jrue Holiday,PHI,False,True
+2013,2013-02-17,East,lopezbr01,Brook Lopez,BRK,False,True
+2013,2013-02-17,East,rondora01,Rajon Rondo,,,False
+2014,2014-02-16,East,irvinky01,Kyrie Irving,CLE,True,True
+2014,2014-02-16,East,jamesle01,LeBron James,MIA,True,True
+2014,2014-02-16,East,georgpa01,Paul George,IND,True,True
+2014,2014-02-16,East,anthoca01,Carmelo Anthony,NYK,True,True
+2014,2014-02-16,East,wadedw01,Dwyane Wade,MIA,True,True
+2014,2014-02-16,East,noahjo01,Joakim Noah,CHI,False,True
+2014,2014-02-16,East,walljo01,John Wall,WAS,False,True
+2014,2014-02-16,East,derozde01,DeMar DeRozan,TOR,False,True
+2014,2014-02-16,East,millspa01,Paul Millsap,ATL,False,True
+2014,2014-02-16,East,hibbero01,Roy Hibbert,IND,False,True
+2014,2014-02-16,East,boshch01,Chris Bosh,MIA,False,True
+2014,2014-02-16,East,johnsjo02,Joe Johnson,BRK,False,True
+2014,2014-02-16,West,duranke01,Kevin Durant,OKC,True,True
+2014,2014-02-16,West,loveke01,Kevin Love,MIN,True,True
+2014,2014-02-16,West,griffbl01,Blake Griffin,LAC,True,True
+2014,2014-02-16,West,curryst01,Stephen Curry,GSW,True,True
+2014,2014-02-16,West,hardeja01,James Harden,HOU,True,True
+2014,2014-02-16,West,paulch01,Chris Paul,LAC,False,True
+2014,2014-02-16,West,howardw01,Dwight Howard,HOU,False,True
+2014,2014-02-16,West,aldrila01,LaMarcus Aldridge,POR,False,True
+2014,2014-02-16,West,parketo01,Tony Parker,SAS,False,True
+2014,2014-02-16,West,davisan02,Anthony Davis,NOP,False,True
+2014,2014-02-16,West,lillada01,Damian Lillard,POR,False,True
+2014,2014-02-16,West,nowitdi01,Dirk Nowitzki,DAL,False,True
+2014,2014-02-16,West,bryanko01,Kobe Bryant,,,False
+2015,2015-02-15,West,hardeja01,James Harden,HOU,True,True
+2015,2015-02-15,West,curryst01,Stephen Curry,GSW,True,True
+2015,2015-02-15,West,gasolma01,Marc Gasol,MEM,True,True
+2015,2015-02-15,West,thompkl01,Klay Thompson,GSW,True,True
+2015,2015-02-15,West,aldrila01,LaMarcus Aldridge,POR,True,True
+2015,2015-02-15,West,paulch01,Chris Paul,LAC,False,True
+2015,2015-02-15,West,westbru01,Russell Westbrook,OKC,False,True
+2015,2015-02-15,West,couside01,DeMarcus Cousins,SAC,False,True
+2015,2015-02-15,West,lillada01,Damian Lillard,POR,False,True
+2015,2015-02-15,West,duncati01,Tim Duncan,SAS,False,True
+2015,2015-02-15,West,nowitdi01,Dirk Nowitzki,DAL,False,True
+2015,2015-02-15,West,duranke01,Kevin Durant,OKC,False,True
+2015,2015-02-15,East,jamesle01,LeBron James,CLE,True,True
+2015,2015-02-15,East,anthoca01,Carmelo Anthony,NYK,True,True
+2015,2015-02-15,East,walljo01,John Wall,WAS,True,True
+2015,2015-02-15,East,gasolpa01,Pau Gasol,CHI,True,True
+2015,2015-02-15,East,lowryky01,Kyle Lowry,TOR,True,True
+2015,2015-02-15,East,irvinky01,Kyrie Irving,CLE,False,True
+2015,2015-02-15,East,korveky01,Kyle Korver,ATL,False,True
+2015,2015-02-15,East,millspa01,Paul Millsap,ATL,False,True
+2015,2015-02-15,East,horfoal01,Al Horford,ATL,False,True
+2015,2015-02-15,East,teaguje01,Jeff Teague,ATL,False,True
+2015,2015-02-15,East,boshch01,Chris Bosh,MIA,False,True
+2015,2015-02-15,East,butleji01,Jimmy Butler,CHI,False,True
+2015,2015-02-15,East,wadedw01,Dwyane Wade,,,False
+2015,2015-02-15,West,bryanko01,Kobe Bryant,,,False
+2015,2015-02-15,West,davisan02,Anthony Davis,,,False
+2015,2015-02-15,West,griffbl01,Blake Griffin,,,False
+2016,2016-02-14,West,curryst01,Stephen Curry,GSW,True,True
+2016,2016-02-14,West,bryanko01,Kobe Bryant,LAL,True,True
+2016,2016-02-14,West,leonaka01,Kawhi Leonard,SAS,True,True
+2016,2016-02-14,West,duranke01,Kevin Durant,OKC,True,True
+2016,2016-02-14,West,westbru01,Russell Westbrook,OKC,True,True
+2016,2016-02-14,West,hardeja01,James Harden,HOU,False,True
+2016,2016-02-14,West,thompkl01,Klay Thompson,GSW,False,True
+2016,2016-02-14,West,paulch01,Chris Paul,LAC,False,True
+2016,2016-02-14,West,davisan02,Anthony Davis,NOP,False,True
+2016,2016-02-14,West,aldrila01,LaMarcus Aldridge,SAS,False,True
+2016,2016-02-14,West,greendr01,Draymond Green,GSW,False,True
+2016,2016-02-14,West,couside01,DeMarcus Cousins,SAC,False,True
+2016,2016-02-14,East,lowryky01,Kyle Lowry,TOR,True,True
+2016,2016-02-14,East,georgpa01,Paul George,IND,True,True
+2016,2016-02-14,East,anthoca01,Carmelo Anthony,NYK,True,True
+2016,2016-02-14,East,wadedw01,Dwyane Wade,MIA,True,True
+2016,2016-02-14,East,jamesle01,LeBron James,CLE,True,True
+2016,2016-02-14,East,walljo01,John Wall,WAS,False,True
+2016,2016-02-14,East,millspa01,Paul Millsap,ATL,False,True
+2016,2016-02-14,East,thomais02,Isaiah Thomas,BOS,False,True
+2016,2016-02-14,East,derozde01,DeMar DeRozan,TOR,False,True
+2016,2016-02-14,East,drumman01,Andre Drummond,DET,False,True
+2016,2016-02-14,East,gasolpa01,Pau Gasol,CHI,False,True
+2016,2016-02-14,East,horfoal01,Al Horford,ATL,False,True
+2016,2016-02-14,East,boshch01,Chris Bosh,,,False
+2016,2016-02-14,East,butleji01,Jimmy Butler,,,False
+2017,2017-02-19,West,davisan02,Anthony Davis,NOP,True,True
+2017,2017-02-19,West,hardeja01,James Harden,HOU,True,True
+2017,2017-02-19,West,curryst01,Stephen Curry,GSW,True,True
+2017,2017-02-19,West,duranke01,Kevin Durant,GSW,True,True
+2017,2017-02-19,West,leonaka01,Kawhi Leonard,SAS,True,True
+2017,2017-02-19,West,gasolma01,Marc Gasol,MEM,False,True
+2017,2017-02-19,West,westbru01,Russell Westbrook,OKC,False,True
+2017,2017-02-19,West,thompkl01,Klay Thompson,GSW,False,True
+2017,2017-02-19,West,haywago01,Gordon Hayward,UTA,False,True
+2017,2017-02-19,West,greendr01,Draymond Green,GSW,False,True
+2017,2017-02-19,West,jordade01,DeAndre Jordan,LAC,False,True
+2017,2017-02-19,West,couside01,DeMarcus Cousins,SAC,False,True
+2017,2017-02-19,East,derozde01,DeMar DeRozan,TOR,True,True
+2017,2017-02-19,East,antetgi01,Giannis Antetokounmpo,MIL,True,True
+2017,2017-02-19,East,irvinky01,Kyrie Irving,CLE,True,True
+2017,2017-02-19,East,jamesle01,LeBron James,CLE,True,True
+2017,2017-02-19,East,butleji01,Jimmy Butler,CHI,True,True
+2017,2017-02-19,East,georgpa01,Paul George,IND,False,True
+2017,2017-02-19,East,walljo01,John Wall,WAS,False,True
+2017,2017-02-19,East,walkeke02,Kemba Walker,CHO,False,True
+2017,2017-02-19,East,anthoca01,Carmelo Anthony,NYK,False,True
+2017,2017-02-19,East,thomais02,Isaiah Thomas,BOS,False,True
+2017,2017-02-19,East,lowryky01,Kyle Lowry,TOR,False,True
+2017,2017-02-19,East,millspa01,Paul Millsap,ATL,False,True
+2017,2017-02-19,East,loveke01,Kevin Love,,,False
+2018,2018-02-18,Team LeBron,jamesle01,LeBron James,CLE,True,True
+2018,2018-02-18,Team LeBron,duranke01,Kevin Durant,GSW,True,True
+2018,2018-02-18,Team LeBron,westbru01,Russell Westbrook,OKC,True,True
+2018,2018-02-18,Team LeBron,irvinky01,Kyrie Irving,BOS,True,True
+2018,2018-02-18,Team LeBron,davisan02,Anthony Davis,NOP,True,True
+2018,2018-02-18,Team LeBron,georgpa01,Paul George,OKC,False,True
+2018,2018-02-18,Team LeBron,drumman01,Andre Drummond,DET,False,True
+2018,2018-02-18,Team LeBron,bealbr01,Bradley Beal,WAS,False,True
+2018,2018-02-18,Team LeBron,oladivi01,Victor Oladipo,IND,False,True
+2018,2018-02-18,Team LeBron,walkeke02,Kemba Walker,CHO,False,True
+2018,2018-02-18,Team LeBron,dragigo01,Goran Dragić,MIA,False,True
+2018,2018-02-18,Team LeBron,aldrila01,LaMarcus Aldridge,SAS,False,True
+2018,2018-02-18,Team Stephen,hardeja01,James Harden,HOU,True,True
+2018,2018-02-18,Team Stephen,derozde01,DeMar DeRozan,TOR,True,True
+2018,2018-02-18,Team Stephen,curryst01,Stephen Curry,GSW,True,True
+2018,2018-02-18,Team Stephen,antetgi01,Giannis Antetokounmpo,MIL,True,True
+2018,2018-02-18,Team Stephen,embiijo01,Joel Embiid,PHI,True,True
+2018,2018-02-18,Team Stephen,lowryky01,Kyle Lowry,TOR,False,True
+2018,2018-02-18,Team Stephen,thompkl01,Klay Thompson,GSW,False,True
+2018,2018-02-18,Team Stephen,lillada01,Damian Lillard,POR,False,True
+2018,2018-02-18,Team Stephen,greendr01,Draymond Green,GSW,False,True
+2018,2018-02-18,Team Stephen,townska01,Karl-Anthony Towns,MIN,False,True
+2018,2018-02-18,Team Stephen,horfoal01,Al Horford,BOS,False,True
+2018,2018-02-18,Team LeBron,couside01,DeMarcus Cousins,,,False
+2018,2018-02-18,Team LeBron,loveke01,Kevin Love,,,False
+2018,2018-02-18,Team LeBron,porzikr01,Kristaps Porziņģis,,,False
+2018,2018-02-18,Team LeBron,walljo01,John Wall,,,False
+2018,2018-02-18,Team Stephen,butleji01,Jimmy Butler,,,False
+2019,2019-02-17,Team LeBron,jamesle01,LeBron James,LAL,True,True
+2019,2019-02-17,Team LeBron,hardeja01,James Harden,HOU,True,True
+2019,2019-02-17,Team LeBron,duranke01,Kevin Durant,GSW,True,True
+2019,2019-02-17,Team LeBron,irvinky01,Kyrie Irving,BOS,True,True
+2019,2019-02-17,Team LeBron,leonaka01,Kawhi Leonard,TOR,True,True
+2019,2019-02-17,Team LeBron,lillada01,Damian Lillard,POR,False,True
+2019,2019-02-17,Team LeBron,thompkl01,Klay Thompson,GSW,False,True
+2019,2019-02-17,Team LeBron,bealbr01,Bradley Beal,WAS,False,True
+2019,2019-02-17,Team LeBron,simmobe01,Ben Simmons,PHI,False,True
+2019,2019-02-17,Team LeBron,townska01,Karl-Anthony Towns,MIN,False,True
+2019,2019-02-17,Team LeBron,aldrila01,LaMarcus Aldridge,SAS,False,True
+2019,2019-02-17,Team LeBron,wadedw01,Dwyane Wade,MIA,False,True
+2019,2019-02-17,Team LeBron,davisan02,Anthony Davis,NOP,False,True
+2019,2019-02-17,Team Giannis,curryst01,Stephen Curry,GSW,True,True
+2019,2019-02-17,Team Giannis,antetgi01,Giannis Antetokounmpo,MIL,True,True
+2019,2019-02-17,Team Giannis,georgpa01,Paul George,OKC,True,True
+2019,2019-02-17,Team Giannis,embiijo01,Joel Embiid,PHI,True,True
+2019,2019-02-17,Team Giannis,walkeke02,Kemba Walker,CHO,True,True
+2019,2019-02-17,Team Giannis,middlkh01,Khris Middleton,MIL,False,True
+2019,2019-02-17,Team Giannis,griffbl01,Blake Griffin,DET,False,True
+2019,2019-02-17,Team Giannis,westbru01,Russell Westbrook,OKC,False,True
+2019,2019-02-17,Team Giannis,jokicni01,Nikola Jokić,DEN,False,True
+2019,2019-02-17,Team Giannis,lowryky01,Kyle Lowry,TOR,False,True
+2019,2019-02-17,Team Giannis,russeda01,D'Angelo Russell,BRK,False,True
+2019,2019-02-17,Team Giannis,vucevni01,Nikola Vučević,ORL,False,True
+2019,2019-02-17,Team Giannis,nowitdi01,Dirk Nowitzki,DAL,False,True
+2019,2019-02-17,Team Giannis,oladivi01,Victor Oladipo,,,False
+2020,2020-02-16,Team LeBron,leonaka01,Kawhi Leonard,LAC,True,True
+2020,2020-02-16,Team LeBron,davisan02,Anthony Davis,LAL,True,True
+2020,2020-02-16,Team LeBron,jamesle01,LeBron James,LAL,True,True
+2020,2020-02-16,Team LeBron,hardeja01,James Harden,HOU,True,True
+2020,2020-02-16,Team LeBron,doncilu01,Luka Dončić,DAL,True,True
+2020,2020-02-16,Team LeBron,simmobe01,Ben Simmons,PHI,False,True
+2020,2020-02-16,Team LeBron,westbru01,Russell Westbrook,HOU,False,True
+2020,2020-02-16,Team LeBron,paulch01,Chris Paul,OKC,False,True
+2020,2020-02-16,Team LeBron,bookede01,Devin Booker,PHO,False,True
+2020,2020-02-16,Team LeBron,sabondo01,Domantas Sabonis,IND,False,True
+2020,2020-02-16,Team LeBron,tatumja01,Jayson Tatum,BOS,False,True
+2020,2020-02-16,Team LeBron,jokicni01,Nikola Jokić,DEN,False,True
+2020,2020-02-16,Team Giannis,antetgi01,Giannis Antetokounmpo,MIL,True,True
+2020,2020-02-16,Team Giannis,walkeke02,Kemba Walker,BOS,True,True
+2020,2020-02-16,Team Giannis,embiijo01,Joel Embiid,PHI,True,True
+2020,2020-02-16,Team Giannis,siakapa01,Pascal Siakam,TOR,True,True
+2020,2020-02-16,Team Giannis,youngtr01,Trae Young,ATL,True,True
+2020,2020-02-16,Team Giannis,lowryky01,Kyle Lowry,TOR,False,True
+2020,2020-02-16,Team Giannis,middlkh01,Khris Middleton,MIL,False,True
+2020,2020-02-16,Team Giannis,goberru01,Rudy Gobert,UTA,False,True
+2020,2020-02-16,Team Giannis,mitchdo01,Donovan Mitchell,UTA,False,True
+2020,2020-02-16,Team Giannis,butleji01,Jimmy Butler,MIA,False,True
+2020,2020-02-16,Team Giannis,adebaba01,Bam Adebayo,MIA,False,True
+2020,2020-02-16,Team Giannis,ingrabr01,Brandon Ingram,NOP,False,True
+2020,2020-02-16,Team LeBron,lillada01,Damian Lillard,,,False
+2021,2021-03-07,Team LeBron,doncilu01,Luka Dončić,DAL,True,True
+2021,2021-03-07,Team LeBron,curryst01,Stephen Curry,GSW,True,True
+2021,2021-03-07,Team LeBron,antetgi01,Giannis Antetokounmpo,MIL,True,True
+2021,2021-03-07,Team LeBron,jokicni01,Nikola Jokić,DEN,True,True
+2021,2021-03-07,Team LeBron,jamesle01,LeBron James,LAL,True,True
+2021,2021-03-07,Team LeBron,paulch01,Chris Paul,PHO,False,True
+2021,2021-03-07,Team LeBron,brownja02,Jaylen Brown,BOS,False,True
+2021,2021-03-07,Team LeBron,georgpa01,Paul George,LAC,False,True
+2021,2021-03-07,Team LeBron,lillada01,Damian Lillard,POR,False,True
+2021,2021-03-07,Team LeBron,sabondo01,Domantas Sabonis,IND,False,True
+2021,2021-03-07,Team LeBron,goberru01,Rudy Gobert,UTA,False,True
+2021,2021-03-07,Team Durant,irvinky01,Kyrie Irving,BRK,True,True
+2021,2021-03-07,Team Durant,bealbr01,Bradley Beal,WAS,True,True
+2021,2021-03-07,Team Durant,leonaka01,Kawhi Leonard,LAC,True,True
+2021,2021-03-07,Team Durant,tatumja01,Jayson Tatum,BOS,True,True
+2021,2021-03-07,Team Durant,willizi01,Zion Williamson,NOP,True,True
+2021,2021-03-07,Team Durant,hardeja01,James Harden,BRK,False,True
+2021,2021-03-07,Team Durant,mitchdo01,Donovan Mitchell,UTA,False,True
+2021,2021-03-07,Team Durant,lavinza01,Zach LaVine,CHI,False,True
+2021,2021-03-07,Team Durant,vucevni01,Nikola Vučević,ORL,False,True
+2021,2021-03-07,Team Durant,randlju01,Julius Randle,NYK,False,True
+2021,2021-03-07,Team Durant,conlemi01,Mike Conley,UTA,False,True
+2021,2021-03-07,Team Durant,bookede01,Devin Booker,,,False
+2021,2021-03-07,Team Durant,davisan02,Anthony Davis,,,False
+2021,2021-03-07,Team Durant,duranke01,Kevin Durant,,,False
+2021,2021-03-07,Team Durant,embiijo01,Joel Embiid,,,False
+2021,2021-03-07,Team LeBron,simmobe01,Ben Simmons,,,False
+2022,2022-02-20,Team LeBron,curryst01,Stephen Curry,GSW,True,True
+2022,2022-02-20,Team LeBron,jamesle01,LeBron James,LAL,True,True
+2022,2022-02-20,Team LeBron,antetgi01,Giannis Antetokounmpo,MIL,True,True
+2022,2022-02-20,Team LeBron,derozde01,DeMar DeRozan,CHI,True,True
+2022,2022-02-20,Team LeBron,jokicni01,Nikola Jokić,DEN,True,True
+2022,2022-02-20,Team LeBron,doncilu01,Luka Dončić,DAL,False,True
+2022,2022-02-20,Team LeBron,garlada01,Darius Garland,CLE,False,True
+2022,2022-02-20,Team LeBron,allenja01,Jarrett Allen,CLE,False,True
+2022,2022-02-20,Team LeBron,vanvlfr01,Fred VanVleet,TOR,False,True
+2022,2022-02-20,Team LeBron,butleji01,Jimmy Butler,MIA,False,True
+2022,2022-02-20,Team LeBron,paulch01,Chris Paul,PHO,False,True
+2022,2022-02-20,Team Durant,embiijo01,Joel Embiid,PHI,True,True
+2022,2022-02-20,Team Durant,tatumja01,Jayson Tatum,BOS,True,True
+2022,2022-02-20,Team Durant,youngtr01,Trae Young,ATL,True,True
+2022,2022-02-20,Team Durant,moranja01,Ja Morant,MEM,True,True
+2022,2022-02-20,Team Durant,wiggian01,Andrew Wiggins,GSW,True,True
+2022,2022-02-20,Team Durant,bookede01,Devin Booker,PHO,False,True
+2022,2022-02-20,Team Durant,murrade01,Dejounte Murray,SAS,False,True
+2022,2022-02-20,Team Durant,ballla01,LaMelo Ball,CHO,False,True
+2022,2022-02-20,Team Durant,middlkh01,Khris Middleton,MIL,False,True
+2022,2022-02-20,Team Durant,townska01,Karl-Anthony Towns,MIN,False,True
+2022,2022-02-20,Team Durant,goberru01,Rudy Gobert,UTA,False,True
+2022,2022-02-20,Team Durant,lavinza01,Zach LaVine,CHI,False,True
+2022,2022-02-20,Team Durant,duranke01,Kevin Durant,,,False
+2022,2022-02-20,Team Durant,greendr01,Draymond Green,,,False
+2022,2022-02-20,Team LeBron,hardeja01,James Harden,,,False
+2022,2022-02-20,Team LeBron,mitchdo01,Donovan Mitchell,,,False
+2023,2023-02-19,Giannis,tatumja01,Jayson Tatum,BOS,True,True
+2023,2023-02-19,Giannis,mitchdo01,Donovan Mitchell,CLE,True,True
+2023,2023-02-19,Giannis,markkla01,Lauri Markkanen,UTA,True,True
+2023,2023-02-19,Giannis,moranja01,Ja Morant,MEM,True,True
+2023,2023-02-19,Giannis,antetgi01,Giannis Antetokounmpo,MIL,True,True
+2023,2023-02-19,Giannis,adebaba01,Bam Adebayo,MIA,False,True
+2023,2023-02-19,Giannis,lillada01,Damian Lillard,POR,False,True
+2023,2023-02-19,Giannis,derozde01,DeMar DeRozan,CHI,False,True
+2023,2023-02-19,Giannis,siakapa01,Pascal Siakam,TOR,False,True
+2023,2023-02-19,Giannis,sabondo01,Domantas Sabonis,SAC,False,True
+2023,2023-02-19,Giannis,gilgesh01,Shai Gilgeous-Alexander,OKC,False,True
+2023,2023-02-19,Giannis,holidjr01,Jrue Holiday,MIL,False,True
+2023,2023-02-19,LeBron,irvinky01,Kyrie Irving,DAL,True,True
+2023,2023-02-19,LeBron,embiijo01,Joel Embiid,PHI,True,True
+2023,2023-02-19,LeBron,jokicni01,Nikola Jokić,DEN,True,True
+2023,2023-02-19,LeBron,doncilu01,Luka Dončić,DAL,True,True
+2023,2023-02-19,LeBron,jamesle01,LeBron James,LAL,True,True
+2023,2023-02-19,LeBron,brownja02,Jaylen Brown,BOS,False,True
+2023,2023-02-19,LeBron,randlju01,Julius Randle,NYK,False,True
+2023,2023-02-19,LeBron,georgpa01,Paul George,LAC,False,True
+2023,2023-02-19,LeBron,edwaran01,Anthony Edwards,MIN,False,True
+2023,2023-02-19,LeBron,halibty01,Tyrese Haliburton,IND,False,True
+2023,2023-02-19,LeBron,foxde01,De'Aaron Fox,SAC,False,True
+2023,2023-02-19,LeBron,jacksja02,Jaren Jackson Jr.,MEM,False,True
+2023,2023-02-19,Giannis,duranke01,Kevin Durant,,,False
+2023,2023-02-19,LeBron,curryst01,Stephen Curry,,,False
+2023,2023-02-19,LeBron,willizi01,Zion Williamson,,,False
+2024,2024-02-18,East,lillada01,Damian Lillard,MIL,True,True
+2024,2024-02-18,East,halibty01,Tyrese Haliburton,IND,True,True
+2024,2024-02-18,East,antetgi01,Giannis Antetokounmpo,MIL,True,True
+2024,2024-02-18,East,tatumja01,Jayson Tatum,BOS,True,True
+2024,2024-02-18,East,adebaba01,Bam Adebayo,MIA,True,True
+2024,2024-02-18,East,brownja02,Jaylen Brown,BOS,False,True
+2024,2024-02-18,East,banchpa01,Paolo Banchero,ORL,False,True
+2024,2024-02-18,East,barnesc01,Scottie Barnes,TOR,False,True
+2024,2024-02-18,East,brunsja01,Jalen Brunson,NYK,False,True
+2024,2024-02-18,East,maxeyty01,Tyrese Maxey,PHI,False,True
+2024,2024-02-18,East,mitchdo01,Donovan Mitchell,CLE,False,True
+2024,2024-02-18,East,youngtr01,Trae Young,ATL,False,True
+2024,2024-02-18,West,gilgesh01,Shai Gilgeous-Alexander,OKC,True,True
+2024,2024-02-18,West,duranke01,Kevin Durant,PHO,True,True
+2024,2024-02-18,West,jokicni01,Nikola Jokić,DEN,True,True
+2024,2024-02-18,West,doncilu01,Luka Dončić,DAL,True,True
+2024,2024-02-18,West,jamesle01,LeBron James,LAL,True,True
+2024,2024-02-18,West,townska01,Karl-Anthony Towns,MIN,False,True
+2024,2024-02-18,West,curryst01,Stephen Curry,GSW,False,True
+2024,2024-02-18,West,davisan02,Anthony Davis,LAL,False,True
+2024,2024-02-18,West,bookede01,Devin Booker,PHO,False,True
+2024,2024-02-18,West,edwaran01,Anthony Edwards,MIN,False,True
+2024,2024-02-18,West,leonaka01,Kawhi Leonard,LAC,False,True
+2024,2024-02-18,West,georgpa01,Paul George,LAC,False,True
+2024,2024-02-18,East,embiijo01,Joel Embiid,,,False
+2024,2024-02-18,East,randlju01,Julius Randle,,,False
+2025,2025-02-16,,gilgesh01,Shai Gilgeous-Alexander,OKC,True,
+2025,2025-02-16,,antetgi01,Giannis Antetokounmpo,MIL,True,
+2025,2025-02-16,,jokicni01,Nikola Jokić,DEN,True,
+2025,2025-02-16,,edwaran01,Anthony Edwards,MIN,False,
+2025,2025-02-16,,tatumja01,Jayson Tatum,BOS,True,
+2025,2025-02-16,,duranke01,Kevin Durant,PHO,True,
+2025,2025-02-16,,cunnica01,Cade Cunningham,DET,False,
+2025,2025-02-16,,brunsja01,Jalen Brunson,NYK,True,
+2025,2025-02-16,,lillada01,Damian Lillard,MIL,False,
+2025,2025-02-16,,davisan02,Anthony Davis,2TM,False,
+2025,2025-02-16,,irvinky01,Kyrie Irving,DAL,False,
+2025,2025-02-16,,curryst01,Stephen Curry,GSW,True,
+2025,2025-02-16,,jamesle01,LeBron James,LAL,True,
+2025,2025-02-16,,townska01,Karl-Anthony Towns,NYK,True,
+2025,2025-02-16,,wembavi01,Victor Wembanyama,SAS,False,
+2025,2025-02-16,,youngtr01,Trae Young,ATL,False,
+2025,2025-02-16,,mitchdo01,Donovan Mitchell,CLE,True,
+2025,2025-02-16,,herroty01,Tyler Herro,MIA,False,
+2025,2025-02-16,,hardeja01,James Harden,LAC,False,
+2025,2025-02-16,,brownja02,Jaylen Brown,BOS,False,
+2025,2025-02-16,,jacksja02,Jaren Jackson Jr.,MEM,False,
+2025,2025-02-16,,willija06,Jalen Williams,OKC,False,
+2025,2025-02-16,,garlada01,Darius Garland,CLE,False,
+2025,2025-02-16,,siakapa01,Pascal Siakam,IND,False,
+2025,2025-02-16,,sengual01,Alperen Şengün,HOU,False,
+2025,2025-02-16,,mobleev01,Evan Mobley,CLE,False,
+2026,2026-02-15,,doncilu01,Luka Dončić,LAL,,
+2026,2026-02-15,,gilgesh01,Shai Gilgeous-Alexander,OKC,,
+2026,2026-02-15,,edwaran01,Anthony Edwards,MIN,,
+2026,2026-02-15,,brownja02,Jaylen Brown,BOS,,
+2026,2026-02-15,,maxeyty01,Tyrese Maxey,PHI,,
+2026,2026-02-15,,leonaka01,Kawhi Leonard,LAC,,
+2026,2026-02-15,,mitchdo01,Donovan Mitchell,CLE,,
+2026,2026-02-15,,jokicni01,Nikola Jokić,DEN,,
+2026,2026-02-15,,antetgi01,Giannis Antetokounmpo,MIL,,
+2026,2026-02-15,,curryst01,Stephen Curry,GSW,,
+2026,2026-02-15,,bookede01,Devin Booker,PHO,,
+2026,2026-02-15,,brunsja01,Jalen Brunson,NYK,,
+2026,2026-02-15,,duranke01,Kevin Durant,HOU,,
+2026,2026-02-15,,murraja01,Jamal Murray,DEN,,
+2026,2026-02-15,,wembavi01,Victor Wembanyama,SAS,,
+2026,2026-02-15,,avdijde01,Deni Avdija,POR,,
+2026,2026-02-15,,siakapa01,Pascal Siakam,IND,,
+2026,2026-02-15,,cunnica01,Cade Cunningham,DET,,
+2026,2026-02-15,,johnsja05,Jalen Johnson,ATL,,
+2026,2026-02-15,,powelno01,Norman Powell,MIA,,
+2026,2026-02-15,,ingrabr01,Brandon Ingram,TOR,,
+2026,2026-02-15,,jamesle01,LeBron James,LAL,,
+2026,2026-02-15,,sengual01,Alperen Şengün,HOU,,
+2026,2026-02-15,,townska01,Karl-Anthony Towns,NYK,,
+2026,2026-02-15,,durenja01,Jalen Duren,DET,,
+2026,2026-02-15,,foxde01,De'Aaron Fox,SAS,,
+2026,2026-02-15,,barnesc01,Scottie Barnes,TOR,,
+2026,2026-02-15,,holmgch01,Chet Holmgren,OKC,,
