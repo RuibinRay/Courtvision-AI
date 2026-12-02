@@ -5,3 +5,4 @@ __pycache__/
 .DS_Store
 .claude/
 backend/ml/artifacts/*.pkl.bak
+backend/pipeline/.cache/

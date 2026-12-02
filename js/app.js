@@ -21,6 +21,7 @@ route('/game/:id',       () => import('./views/game.js'));
 route('/games',          () => import('./views/games.js'));
 route('/predictions',    () => import('./views/predictions.js'));
 route('/compare',        () => import('./views/compare.js'));
+route('/trade',          () => import('./views/trade.js'));
 route('/datalab',        () => import('./views/datalab.js'));
 route('/history',        () => import('./views/history.js'));
 route('/models',         () => import('./views/models.js'));

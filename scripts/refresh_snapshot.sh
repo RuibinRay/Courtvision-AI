@@ -34,6 +34,8 @@ if [ -z "${CV_SKIP_FETCH:-}" ]; then
   (cd backend/pipeline && "$PY" build_snapshot.py teams players games lineups manifest) >>"$LOG" 2>&1 || fail "pipeline step failed"
   say "training models"
   (cd backend/ml && "$PY" train.py) >>"$LOG" 2>&1 || fail "model training failed"
+  say "trade lab: contracts and player values"
+  (cd backend/pipeline && "$PY" build_snapshot.py finance) >>"$LOG" 2>&1 || say "trade lab step failed; keeping the previous finance/trade.json"
   (cd backend/pipeline && "$PY" build_snapshot.py manifest) >>"$LOG" 2>&1 || fail "manifest step failed"
 else
   say "CV_SKIP_FETCH set: pipeline skipped"

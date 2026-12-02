@@ -1,5 +1,5 @@
 {
- "generated_at":"2026-12-02T16:10:13+00:00",
+ "generated_at":"2026-12-02T17:06:11+00:00",
  "season":"2026-27",
  "sources":[
   {
@@ -8,13 +8,23 @@
    "license":"Personal, educational, non-commercial research use. Data © NBA Properties."
   },
   {
+   "name":"Basketball-Reference team payroll pages",
+   "use":"player contracts, team payrolls and the salary cap for the Trade Lab",
+   "license":"Public pages fetched politely (one per team, 3.6 s apart) for a non-commercial portfolio demo. Data © Sports Reference LLC."
+  },
+  {
+   "name":"BAN-0300 All-Star ticket study (TixInfo, Basketball-Reference)",
+   "use":"star ticket premium, attendance effects and per-team ticket markets in the Trade Lab",
+   "license":"TixInfo price data: free for research and teaching with credit (tixinfo.com); only per-team aggregates are published here."
+  },
+  {
    "name":"ESPN public scoreboard API",
    "use":"live scores, box scores and play-by-play in the browser",
    "license":"Unofficial public endpoint; used read-only for a non-commercial portfolio demo."
   }
  ],
- "file_count":1037,
- "total_bytes":20772368,
+ "file_count":1038,
+ "total_bytes":20913046,
  "files":{
   "players/index_totals.json":{
    "bytes":108056
@@ -1647,6 +1657,9 @@
   },
   "teams/meta.json":{
    "bytes":6882
+  },
+  "finance/trade.json":{
+   "bytes":140678
   },
   "games/2016-17.json":{
    "bytes":180751
