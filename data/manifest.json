@@ -1,5 +1,5 @@
 {
- "generated_at":"2026-12-03T14:26:14+00:00",
+ "generated_at":"2026-12-04T08:48:00+00:00",
  "season":"2026-27",
  "sources":[
   {
@@ -23,26 +23,26 @@
    "license":"Unofficial public endpoint; used read-only for a non-commercial portfolio demo."
   }
  ],
- "file_count":1043,
- "total_bytes":21219631,
+ "file_count":1047,
+ "total_bytes":21307985,
  "files":{
   "players/index_totals.json":{
-   "bytes":108761
+   "bytes":109190
   },
   "players/gamelogs_2025-26.json":{
    "bytes":2798377
   },
   "players/profiles.json":{
-   "bytes":129331
+   "bytes":129864
   },
   "players/gamelogs.json":{
-   "bytes":746982
+   "bytes":753827
   },
   "players/deep_ids.json":{
-   "bytes":7797
+   "bytes":7829
   },
   "players/index.json":{
-   "bytes":118348
+   "bytes":118813
   },
   "players/career/1627747.json":{
    "bytes":2852
@@ -52,6 +52,9 @@
   },
   "players/career/1642352.json":{
    "bytes":811
+  },
+  "players/career/1643113.json":{
+   "bytes":529
   },
   "players/career/1631105.json":{
    "bytes":1198
@@ -111,7 +114,7 @@
    "bytes":972
   },
   "players/career/1629630.json":{
-   "bytes":1766
+   "bytes":1768
   },
   "players/career/1642954.json":{
    "bytes":667
@@ -159,7 +162,7 @@
    "bytes":2390
   },
   "players/career/1629651.json":{
-   "bytes":1607
+   "bytes":1608
   },
   "players/career/1642962.json":{
    "bytes":644
@@ -174,7 +177,7 @@
    "bytes":861
   },
   "players/career/202691.json":{
-   "bytes":3082
+   "bytes":3083
   },
   "players/career/1642276.json":{
    "bytes":878
@@ -195,7 +198,7 @@
    "bytes":778
   },
   "players/career/1630558.json":{
-   "bytes":1533
+   "bytes":1532
   },
   "players/career/1629057.json":{
    "bytes":1967
@@ -222,7 +225,7 @@
    "bytes":1210
   },
   "players/career/203994.json":{
-   "bytes":2813
+   "bytes":2814
   },
   "players/career/1641764.json":{
    "bytes":1017
@@ -234,7 +237,7 @@
    "bytes":1839
   },
   "players/career/1642959.json":{
-   "bytes":815
+   "bytes":816
   },
   "players/career/1631124.json":{
    "bytes":1137
@@ -279,7 +282,7 @@
    "bytes":2080
   },
   "players/career/1630172.json":{
-   "bytes":1331
+   "bytes":1332
   },
   "players/career/1629646.json":{
    "bytes":1482
@@ -309,7 +312,7 @@
    "bytes":2177
   },
   "players/career/1641729.json":{
-   "bytes":899
+   "bytes":900
   },
   "players/career/202331.json":{
    "bytes":3743
@@ -339,7 +342,7 @@
    "bytes":664
   },
   "players/career/1630703.json":{
-   "bytes":999
+   "bytes":998
   },
   "players/career/1643738.json":{
    "bytes":531
@@ -363,7 +366,7 @@
    "bytes":2066
   },
   "players/career/1630241.json":{
-   "bytes":1555
+   "bytes":1557
   },
   "players/career/1642484.json":{
    "bytes":995
@@ -396,10 +399,10 @@
    "bytes":1929
   },
   "players/career/1630200.json":{
-   "bytes":1426
+   "bytes":1425
   },
   "players/career/1643407.json":{
-   "bytes":557
+   "bytes":558
   },
   "players/career/1630579.json":{
    "bytes":1424
@@ -435,7 +438,7 @@
    "bytes":2131
   },
   "players/career/1642860.json":{
-   "bytes":659
+   "bytes":661
   },
   "players/career/1643621.json":{
    "bytes":529
@@ -447,7 +450,7 @@
    "bytes":529
   },
   "players/career/1628380.json":{
-   "bytes":1841
+   "bytes":1842
   },
   "players/career/1631288.json":{
    "bytes":1062
@@ -465,7 +468,7 @@
    "bytes":1289
   },
   "players/career/203507.json":{
-   "bytes":3081
+   "bytes":3083
   },
   "players/career/1631230.json":{
    "bytes":1059
@@ -477,10 +480,10 @@
    "bytes":2263
   },
   "players/career/1642270.json":{
-   "bytes":887
+   "bytes":888
   },
   "players/career/1641722.json":{
-   "bytes":965
+   "bytes":966
   },
   "players/career/203897.json":{
    "bytes":2306
@@ -507,7 +510,7 @@
    "bytes":887
   },
   "players/career/1627741.json":{
-   "bytes":2867
+   "bytes":2869
   },
   "players/career/1630591.json":{
    "bytes":1355
@@ -591,16 +594,16 @@
    "bytes":535
   },
   "players/career/1641739.json":{
-   "bytes":1006
+   "bytes":1004
   },
   "players/career/1642400.json":{
    "bytes":620
   },
   "players/career/1630695.json":{
-   "bytes":1043
+   "bytes":1044
   },
   "players/career/1629637.json":{
-   "bytes":1689
+   "bytes":1690
   },
   "players/career/1643568.json":{
    "bytes":536
@@ -687,7 +690,7 @@
    "bytes":2208
   },
   "players/career/1626171.json":{
-   "bytes":2632
+   "bytes":2631
   },
   "players/career/1642363.json":{
    "bytes":840
@@ -711,13 +714,13 @@
    "bytes":642
   },
   "players/career/1642271.json":{
-   "bytes":784
+   "bytes":785
   },
   "players/career/202696.json":{
    "bytes":3244
   },
   "players/career/1642066.json":{
-   "bytes":652
+   "bytes":649
   },
   "players/career/1631323.json":{
    "bytes":1206
@@ -759,10 +762,10 @@
    "bytes":859
   },
   "players/career/1628378.json":{
-   "bytes":2616
+   "bytes":2617
   },
   "players/career/1631159.json":{
-   "bytes":1203
+   "bytes":1204
   },
   "players/career/1630573.json":{
    "bytes":1574
@@ -864,7 +867,7 @@
    "bytes":643
   },
   "players/career/203114.json":{
-   "bytes":3543
+   "bytes":3544
   },
   "players/career/1626220.json":{
    "bytes":2592
@@ -873,7 +876,7 @@
    "bytes":2698
   },
   "players/career/203952.json":{
-   "bytes":2849
+   "bytes":2850
   },
   "players/career/1642927.json":{
    "bytes":529
@@ -921,7 +924,7 @@
    "bytes":1917
   },
   "players/career/1631212.json":{
-   "bytes":1274
+   "bytes":1276
   },
   "players/career/1642911.json":{
    "bytes":617
@@ -948,7 +951,7 @@
    "bytes":554
   },
   "players/career/1642878.json":{
-   "bytes":742
+   "bytes":743
   },
   "players/career/1630182.json":{
    "bytes":1504
@@ -990,7 +993,7 @@
    "bytes":1188
   },
   "players/career/201935.json":{
-   "bytes":5109
+   "bytes":5110
   },
   "players/career/1641740.json":{
    "bytes":932
@@ -1083,7 +1086,7 @@
    "bytes":3688
   },
   "players/career/1641824.json":{
-   "bytes":795
+   "bytes":797
   },
   "players/career/1629750.json":{
    "bytes":2059
@@ -1110,7 +1113,7 @@
    "bytes":1332
   },
   "players/career/1631321.json":{
-   "bytes":1126
+   "bytes":1125
   },
   "players/career/1642434.json":{
    "bytes":877
@@ -1125,7 +1128,7 @@
    "bytes":734
   },
   "players/career/1642273.json":{
-   "bytes":794
+   "bytes":791
   },
   "players/career/1631248.json":{
    "bytes":948
@@ -1164,7 +1167,7 @@
    "bytes":774
   },
   "players/career/1642281.json":{
-   "bytes":966
+   "bytes":970
   },
   "players/career/1641854.json":{
    "bytes":1043
@@ -1239,7 +1242,7 @@
    "bytes":1189
   },
   "players/career/1631107.json":{
-   "bytes":1262
+   "bytes":1264
   },
   "players/career/1642350.json":{
    "bytes":551
@@ -1344,7 +1347,7 @@
    "bytes":1307
   },
   "players/career/1643408.json":{
-   "bytes":558
+   "bytes":559
   },
   "players/career/1627749.json":{
    "bytes":1896
@@ -1383,10 +1386,10 @@
    "bytes":650
   },
   "players/career/1630166.json":{
-   "bytes":1373
+   "bytes":1376
   },
   "players/career/1642259.json":{
-   "bytes":798
+   "bytes":799
   },
   "players/career/1629605.json":{
    "bytes":980
@@ -1464,7 +1467,7 @@
    "bytes":661
   },
   "players/career/1628389.json":{
-   "bytes":2341
+   "bytes":2342
   },
   "players/career/1642347.json":{
    "bytes":886
@@ -1486,6 +1489,9 @@
   },
   "players/career/1642384.json":{
    "bytes":725
+  },
+  "players/career/1631215.json":{
+   "bytes":529
   },
   "players/career/1631096.json":{
    "bytes":1227
@@ -1509,7 +1515,7 @@
    "bytes":792
   },
   "players/seasons/2024-25.json":{
-   "bytes":139456
+   "bytes":139460
   },
   "players/seasons/2025-26.json":{
    "bytes":142849
@@ -1521,31 +1527,31 @@
    "bytes":147344
   },
   "players/seasons/2023-24.json":{
-   "bytes":139850
+   "bytes":139848
   },
   "players/seasons/2025-26_playoffs.json":{
    "bytes":55181
   },
   "models/matchup_matrix.json":{
-   "bytes":139958
+   "bytes":139980
   },
   "models/logistic.json":{
-   "bytes":2966
+   "bytes":2965
   },
   "models/ridge.json":{
-   "bytes":1501
+   "bytes":1509
   },
   "models/elo.json":{
    "bytes":80350
   },
   "models/team_features.json":{
-   "bytes":22100
+   "bytes":22103
   },
   "models/upcoming_predictions.json":{
-   "bytes":20164
+   "bytes":19872
   },
   "models/eval.json":{
-   "bytes":15958
+   "bytes":15962
   },
   "history/team_seasons.json":{
    "bytes":211283
@@ -1647,28 +1653,28 @@
    "bytes":294247
   },
   "teams/gamelogs.json":{
-   "bytes":72163
+   "bytes":72831
   },
   "teams/standings.json":{
-   "bytes":3833
+   "bytes":3837
   },
   "teams/stats_history.json":{
    "bytes":153715
   },
   "teams/rosters.json":{
-   "bytes":81131
+   "bytes":81132
   },
   "teams/stats.json":{
-   "bytes":82146
+   "bytes":82186
   },
   "teams/lineups.json":{
-   "bytes":65968
+   "bytes":65961
   },
   "teams/meta.json":{
    "bytes":6882
   },
   "finance/trade.json":{
-   "bytes":140740
+   "bytes":140831
   },
   "games/2016-17.json":{
    "bytes":180751
@@ -1704,7 +1710,7 @@
    "bytes":180266
   },
   "games/schedule.json":{
-   "bytes":141868
+   "bytes":141864
   },
   "games/2022-23.json":{
    "bytes":182781
@@ -1719,1441 +1725,1447 @@
    "bytes":182390
   },
   "games/2026-27.json":{
-   "bytes":45350
+   "bytes":45767
   },
   "games/2010-11.json":{
    "bytes":179625
   },
   "shots/1627747.json":{
-   "bytes":4112
+   "bytes":4111
   },
   "shots/1630578.json":{
-   "bytes":43669
+   "bytes":43668
+  },
+  "shots/1643113.json":{
+   "bytes":1936
   },
   "shots/1631105.json":{
-   "bytes":4085
+   "bytes":4084
   },
   "shots/1641712.json":{
-   "bytes":3477
+   "bytes":3476
   },
   "shots/1629020.json":{
-   "bytes":3987
+   "bytes":3986
   },
   "shots/1642885.json":{
-   "bytes":6373
+   "bytes":6372
   },
   "shots/1630256.json":{
-   "bytes":3194
+   "bytes":3193
   },
   "shots/1630169.json":{
-   "bytes":11680
+   "bytes":11679
   },
   "shots/1643410.json":{
-   "bytes":24266
+   "bytes":24265
   },
   "shots/1627751.json":{
-   "bytes":20001
+   "bytes":20000
   },
   "shots/1643555.json":{
-   "bytes":8214
+   "bytes":8213
   },
   "shots/1630581.json":{
-   "bytes":28218
+   "bytes":29645
   },
   "shots/1630702.json":{
-   "bytes":3474
+   "bytes":3473
   },
   "shots/1630217.json":{
-   "bytes":40374
+   "bytes":40373
   },
   "shots/1628963.json":{
-   "bytes":13542
+   "bytes":13541
   },
   "shots/1643257.json":{
-   "bytes":6962
+   "bytes":7102
   },
   "shots/1641790.json":{
-   "bytes":2072
+   "bytes":2071
   },
   "shots/203937.json":{
-   "bytes":4550
+   "bytes":4549
   },
   "shots/1642942.json":{
-   "bytes":3935
+   "bytes":3934
   },
   "shots/1631095.json":{
-   "bytes":35684
+   "bytes":35683
   },
   "shots/1631200.json":{
-   "bytes":10994
+   "bytes":10993
   },
   "shots/1629630.json":{
-   "bytes":13095
+   "bytes":15378
   },
   "shots/1642954.json":{
-   "bytes":15363
+   "bytes":15362
   },
   "shots/1630692.json":{
-   "bytes":18516
+   "bytes":18515
   },
   "shots/1628975.json":{
-   "bytes":11537
+   "bytes":11536
   },
   "shots/1643538.json":{
-   "bytes":2196
+   "bytes":2195
   },
   "shots/1642846.json":{
-   "bytes":38475
+   "bytes":40146
   },
   "shots/203999.json":{
-   "bytes":50483
+   "bytes":50482
   },
   "shots/1626204.json":{
-   "bytes":10916
+   "bytes":10915
   },
   "shots/1642450.json":{
-   "bytes":35754
+   "bytes":35753
   },
   "shots/1642889.json":{
-   "bytes":8943
+   "bytes":8942
   },
   "shots/1642866.json":{
-   "bytes":11661
+   "bytes":11660
   },
   "shots/203110.json":{
-   "bytes":11298
+   "bytes":11297
   },
   "shots/204456.json":{
-   "bytes":10775
+   "bytes":10774
   },
   "shots/1630173.json":{
-   "bytes":20726
+   "bytes":20725
   },
   "shots/1628369.json":{
-   "bytes":58146
+   "bytes":58145
   },
   "shots/1628386.json":{
-   "bytes":21576
+   "bytes":22818
   },
   "shots/1629651.json":{
-   "bytes":9153
+   "bytes":9731
   },
   "shots/1642962.json":{
-   "bytes":2375
+   "bytes":2374
   },
   "shots/1641708.json":{
-   "bytes":35669
+   "bytes":35668
   },
   "shots/203501.json":{
-   "bytes":10595
+   "bytes":10594
   },
   "shots/1642348.json":{
-   "bytes":5627
+   "bytes":5626
   },
   "shots/202691.json":{
-   "bytes":32669
+   "bytes":34479
   },
   "shots/1642276.json":{
-   "bytes":28133
+   "bytes":28132
   },
   "shots/1641724.json":{
-   "bytes":3306
+   "bytes":3305
   },
   "shots/1631133.json":{
-   "bytes":15249
+   "bytes":15248
   },
   "shots/203468.json":{
-   "bytes":25999
+   "bytes":25998
   },
   "shots/1631099.json":{
-   "bytes":22805
+   "bytes":22804
   },
   "shots/1643133.json":{
-   "bytes":2616
+   "bytes":2615
   },
   "shots/1630558.json":{
-   "bytes":35783
+   "bytes":37106
   },
   "shots/1629057.json":{
-   "bytes":10556
+   "bytes":10555
   },
   "shots/1641765.json":{
-   "bytes":11094
+   "bytes":11093
   },
   "shots/1631172.json":{
-   "bytes":9581
+   "bytes":9580
   },
   "shots/1629684.json":{
-   "bytes":9061
+   "bytes":9060
   },
   "shots/1642260.json":{
-   "bytes":3107
+   "bytes":3106
   },
   "shots/1628997.json":{
-   "bytes":11686
+   "bytes":11685
   },
   "shots/1642261.json":{
-   "bytes":2905
+   "bytes":2904
   },
   "shots/1626209.json":{
-   "bytes":21983
+   "bytes":21982
   },
   "shots/203994.json":{
-   "bytes":4308
+   "bytes":5027
   },
   "shots/1641764.json":{
-   "bytes":34974
+   "bytes":34973
   },
   "shots/1630559.json":{
-   "bytes":38162
+   "bytes":38161
   },
   "shots/1629001.json":{
-   "bytes":26143
+   "bytes":26142
   },
   "shots/1642959.json":{
-   "bytes":5439
+   "bytes":5707
   },
   "shots/1631124.json":{
-   "bytes":6209
+   "bytes":6208
   },
   "shots/203081.json":{
-   "bytes":40536
+   "bytes":40535
   },
   "shots/1630631.json":{
-   "bytes":9534
+   "bytes":9533
   },
   "shots/201950.json":{
-   "bytes":33480
+   "bytes":35183
   },
   "shots/1642918.json":{
-   "bytes":10128
+   "bytes":10127
   },
   "shots/1631165.json":{
-   "bytes":13606
+   "bytes":13605
   },
   "shots/1642349.json":{
-   "bytes":42067
+   "bytes":42066
   },
   "shots/1643558.json":{
-   "bytes":2935
+   "bytes":2934
   },
   "shots/203500.json":{
-   "bytes":4713
+   "bytes":4712
   },
   "shots/1641709.json":{
-   "bytes":25250
+   "bytes":25249
   },
   "shots/1630164.json":{
-   "bytes":5740
+   "bytes":5739
   },
   "shots/1631260.json":{
-   "bytes":15432
+   "bytes":15431
   },
   "shots/1628368.json":{
-   "bytes":27480
+   "bytes":27479
   },
   "shots/1630172.json":{
-   "bytes":12194
+   "bytes":12739
   },
   "shots/1629646.json":{
-   "bytes":17365
+   "bytes":17364
   },
   "shots/1629216.json":{
-   "bytes":4654
+   "bytes":4653
   },
   "shots/1642867.json":{
-   "bytes":21030
+   "bytes":21029
   },
   "shots/1631221.json":{
-   "bytes":27752
+   "bytes":27751
   },
   "shots/1629611.json":{
-   "bytes":4307
+   "bytes":4306
   },
   "shots/1631108.json":{
-   "bytes":15087
+   "bytes":15086
   },
   "shots/1642847.json":{
-   "bytes":49513
+   "bytes":49512
   },
   "shots/1631128.json":{
-   "bytes":28650
+   "bytes":28649
   },
   "shots/1629631.json":{
-   "bytes":31270
+   "bytes":31269
   },
   "shots/1641729.json":{
-   "bytes":29055
+   "bytes":30466
   },
   "shots/202331.json":{
-   "bytes":40904
+   "bytes":40903
   },
   "shots/1631094.json":{
-   "bytes":4907
+   "bytes":4906
   },
   "shots/1629627.json":{
-   "bytes":41233
+   "bytes":41232
   },
   "shots/1631217.json":{
-   "bytes":16217
+   "bytes":16216
   },
   "shots/1630543.json":{
-   "bytes":17083
+   "bytes":17082
   },
   "shots/1642502.json":{
-   "bytes":3615
+   "bytes":3614
   },
   "shots/1642851.json":{
-   "bytes":1797
+   "bytes":1796
   },
   "shots/1631169.json":{
-   "bytes":6129
+   "bytes":6128
   },
   "shots/1642914.json":{
-   "bytes":17669
+   "bytes":17668
   },
   "shots/1630703.json":{
-   "bytes":30987
+   "bytes":33177
   },
   "shots/1643738.json":{
-   "bytes":2476
+   "bytes":2475
   },
   "shots/1641705.json":{
-   "bytes":64387
+   "bytes":64386
   },
   "shots/1643411.json":{
-   "bytes":69745
+   "bytes":69744
   },
   "shots/1627750.json":{
-   "bytes":49320
+   "bytes":49319
   },
   "shots/1642345.json":{
-   "bytes":13663
+   "bytes":13662
   },
   "shots/1642892.json":{
-   "bytes":20838
+   "bytes":20837
   },
   "shots/1629060.json":{
-   "bytes":31974
+   "bytes":31973
   },
   "shots/1630241.json":{
-   "bytes":15290
+   "bytes":16546
   },
   "shots/1642484.json":{
-   "bytes":4500
+   "bytes":4499
   },
   "shots/1630611.json":{
-   "bytes":15867
+   "bytes":15866
   },
   "shots/1630538.json":{
-   "bytes":29051
+   "bytes":29050
   },
   "shots/1630168.json":{
-   "bytes":33002
+   "bytes":33001
   },
   "shots/1641744.json":{
-   "bytes":14878
+   "bytes":14877
   },
   "shots/1643515.json":{
-   "bytes":16949
+   "bytes":16948
   },
   "shots/1630191.json":{
-   "bytes":19264
+   "bytes":19263
   },
   "shots/1631104.json":{
-   "bytes":2230
+   "bytes":2229
   },
   "shots/1641713.json":{
-   "bytes":11608
+   "bytes":11607
   },
   "shots/1629021.json":{
-   "bytes":14649
+   "bytes":14648
   },
   "shots/1630200.json":{
-   "bytes":25856
+   "bytes":27429
   },
   "shots/1643407.json":{
-   "bytes":36634
+   "bytes":39437
   },
   "shots/1630579.json":{
-   "bytes":3296
+   "bytes":3295
   },
   "shots/1626157.json":{
-   "bytes":42290
+   "bytes":42289
   },
   "shots/1642353.json":{
-   "bytes":4078
+   "bytes":4077
   },
   "shots/1630596.json":{
-   "bytes":20881
+   "bytes":20880
   },
   "shots/1643542.json":{
-   "bytes":4043
+   "bytes":4042
   },
   "shots/1641718.json":{
-   "bytes":47721
+   "bytes":49609
   },
   "shots/1630572.json":{
-   "bytes":24366
+   "bytes":24365
   },
   "shots/1642358.json":{
-   "bytes":3115
+   "bytes":3114
   },
   "shots/1643637.json":{
-   "bytes":5533
+   "bytes":5532
   },
   "shots/1628379.json":{
-   "bytes":17530
+   "bytes":17529
   },
   "shots/1628396.json":{
-   "bytes":3615
+   "bytes":3614
   },
   "shots/1642860.json":{
-   "bytes":7644
+   "bytes":8485
   },
   "shots/1643621.json":{
-   "bytes":2349
+   "bytes":2348
   },
   "shots/1642876.json":{
-   "bytes":3592
+   "bytes":3591
   },
   "shots/1628380.json":{
-   "bytes":8074
+   "bytes":8334
   },
   "shots/1631288.json":{
-   "bytes":10537
+   "bytes":10536
   },
   "shots/1630163.json":{
-   "bytes":43496
+   "bytes":43495
   },
   "shots/1630533.json":{
-   "bytes":17348
+   "bytes":17347
   },
   "shots/1642964.json":{
-   "bytes":3729
+   "bytes":3728
   },
   "shots/1631119.json":{
-   "bytes":6628
+   "bytes":6627
   },
   "shots/203507.json":{
-   "bytes":50119
+   "bytes":52928
   },
   "shots/1631230.json":{
-   "bytes":7047
+   "bytes":7046
   },
   "shots/1641775.json":{
-   "bytes":12925
+   "bytes":12924
   },
   "shots/1628969.json":{
-   "bytes":29946
+   "bytes":29945
   },
   "shots/1642270.json":{
-   "bytes":25624
+   "bytes":27140
   },
   "shots/1641722.json":{
-   "bytes":11664
+   "bytes":12520
   },
   "shots/203897.json":{
-   "bytes":33604
+   "bytes":33603
   },
   "shots/1642948.json":{
-   "bytes":5967
+   "bytes":5966
   },
   "shots/1627777.json":{
-   "bytes":20854
+   "bytes":20853
   },
   "shots/1629006.json":{
-   "bytes":12463
+   "bytes":13417
   },
   "shots/203497.json":{
-   "bytes":19813
+   "bytes":19812
   },
   "shots/1631123.json":{
-   "bytes":2818
+   "bytes":2817
   },
   "shots/202681.json":{
-   "bytes":41931
+   "bytes":41930
   },
   "shots/1642266.json":{
-   "bytes":30208
+   "bytes":30207
   },
   "shots/1627741.json":{
-   "bytes":21906
+   "bytes":22849
   },
   "shots/1630591.json":{
-   "bytes":17032
+   "bytes":17031
   },
   "shots/1629026.json":{
-   "bytes":22291
+   "bytes":22290
   },
   "shots/1630529.json":{
-   "bytes":22343
+   "bytes":22342
   },
   "shots/1643512.json":{
-   "bytes":17192
+   "bytes":17191
   },
   "shots/1642883.json":{
-   "bytes":17275
+   "bytes":17274
   },
   "shots/1630180.json":{
-   "bytes":42935
+   "bytes":42934
   },
   "shots/1631457.json":{
-   "bytes":4122
+   "bytes":4121
   },
   "shots/1643416.json":{
-   "bytes":5248
+   "bytes":5247
   },
   "shots/1630568.json":{
-   "bytes":13996
+   "bytes":13995
   },
   "shots/1643553.json":{
-   "bytes":16822
+   "bytes":17522
   },
   "shots/1628436.json":{
-   "bytes":9862
+   "bytes":9861
   },
   "shots/1642856.json":{
-   "bytes":21393
+   "bytes":21392
   },
   "shots/1641796.json":{
-   "bytes":19424
+   "bytes":19564
   },
   "shots/1630544.json":{
-   "bytes":3487
+   "bytes":3486
   },
   "shots/1643590.json":{
-   "bytes":1919
+   "bytes":1918
   },
   "shots/1641807.json":{
-   "bytes":3863
+   "bytes":3862
   },
   "shots/1629636.json":{
-   "bytes":47486
+   "bytes":47485
   },
   "shots/1630552.json":{
-   "bytes":43189
+   "bytes":43188
   },
   "shots/1641738.json":{
-   "bytes":5132
+   "bytes":5131
   },
   "shots/1628973.json":{
-   "bytes":67731
+   "bytes":67730
   },
   "shots/1629661.json":{
-   "bytes":26674
+   "bytes":26673
   },
   "shots/1642285.json":{
-   "bytes":27990
+   "bytes":27989
   },
   "shots/1642905.json":{
-   "bytes":4725
+   "bytes":4724
   },
   "shots/1631250.json":{
-   "bytes":5120
+   "bytes":5119
   },
   "shots/1629660.json":{
-   "bytes":47858
+   "bytes":47857
   },
   "shots/1642284.json":{
-   "bytes":3158
+   "bytes":3157
   },
   "shots/1641739.json":{
-   "bytes":30535
+   "bytes":32158
   },
   "shots/1642400.json":{
-   "bytes":3035
+   "bytes":3034
   },
   "shots/1630695.json":{
-   "bytes":5422
+   "bytes":6123
   },
   "shots/1629637.json":{
-   "bytes":15190
+   "bytes":15871
   },
   "shots/1643568.json":{
-   "bytes":3214
+   "bytes":3213
   },
   "shots/1627783.json":{
-   "bytes":51926
+   "bytes":51925
   },
   "shots/1631207.json":{
-   "bytes":2088
+   "bytes":2087
   },
   "shots/1631342.json":{
-   "bytes":6810
+   "bytes":6809
   },
   "shots/1630545.json":{
-   "bytes":27351
+   "bytes":27350
   },
   "shots/1643591.json":{
-   "bytes":2200
+   "bytes":2199
   },
   "shots/1642857.json":{
-   "bytes":16805
+   "bytes":16804
   },
   "shots/1641778.json":{
-   "bytes":10570
+   "bytes":10569
   },
   "shots/1642912.json":{
-   "bytes":3189
+   "bytes":3188
   },
   "shots/1628964.json":{
-   "bytes":12770
+   "bytes":12769
   },
   "shots/1631114.json":{
-   "bytes":7178
+   "bytes":7177
   },
   "shots/1643417.json":{
-   "bytes":17732
+   "bytes":17731
   },
   "shots/1643552.json":{
-   "bytes":10550
+   "bytes":10549
   },
   "shots/1630314.json":{
-   "bytes":18992
-  },
-  "shots/1642882.json":{
-   "bytes":2376
-  },
-  "shots/201599.json":{
-   "bytes":3206
-  },
-  "shots/1628374.json":{
-   "bytes":17338
-  },
-  "shots/1642928.json":{
-   "bytes":6847
-  },
-  "shots/1630178.json":{
-   "bytes":56815
-  },
-  "shots/1629162.json":{
-   "bytes":7644
-  },
-  "shots/1629027.json":{
-   "bytes":39315
-  },
-  "shots/1641715.json":{
-   "bytes":3083
-  },
-  "shots/1643544.json":{
-   "bytes":9304
-  },
-  "shots/1642355.json":{
-   "bytes":2245
-  },
-  "shots/1630590.json":{
-   "bytes":5438
-  },
-  "shots/1642267.json":{
-   "bytes":11121
-  },
-  "shots/1628991.json":{
-   "bytes":7939
-  },
-  "shots/203992.json":{
-   "bytes":12574
-  },
-  "shots/1626171.json":{
-   "bytes":21554
-  },
-  "shots/1642363.json":{
-   "bytes":11457
-  },
-  "shots/1626167.json":{
-   "bytes":20467
-  },
-  "shots/1630549.json":{
-   "bytes":20709
-  },
-  "shots/1629011.json":{
-   "bytes":9046
-  },
-  "shots/1630230.json":{
-   "bytes":25087
-  },
-  "shots/1642949.json":{
-   "bytes":3908
-  },
-  "shots/1642271.json":{
-   "bytes":9927
-  },
-  "shots/202696.json":{
-   "bytes":11111
-  },
-  "shots/1642066.json":{
-   "bytes":5516
-  },
-  "shots/1631323.json":{
-   "bytes":6648
-  },
-  "shots/1630162.json":{
-   "bytes":16461
-  },
-  "shots/1630532.json":{
-   "bytes":58243
-  },
-  "shots/1629656.json":{
-   "bytes":24818
-  },
-  "shots/1643509.json":{
-   "bytes":27669
-  },
-  "shots/1642461.json":{
-   "bytes":5853
-  },
-  "shots/1627832.json":{
-   "bytes":29733
-  },
-  "shots/1642877.json":{
-   "bytes":10630
-  },
-  "shots/1628381.json":{
-   "bytes":26916
-  },
-  "shots/1630174.json":{
-   "bytes":27399
-  },
-  "shots/1628401.json":{
-   "bytes":35912
-  },
-  "shots/1629640.json":{
-   "bytes":23687
-  },
-  "shots/1641871.json":{
-   "bytes":3550
-  },
-  "shots/1628378.json":{
-   "bytes":55210
-  },
-  "shots/1631159.json":{
-   "bytes":9757
-  },
-  "shots/1630573.json":{
-   "bytes":21557
-  },
-  "shots/1642359.json":{
-   "bytes":6920
-  },
-  "shots/1627936.json":{
-   "bytes":15149
-  },
-  "shots/1642264.json":{
-   "bytes":46258
-  },
-  "shots/1629680.json":{
    "bytes":18991
   },
+  "shots/1642882.json":{
+   "bytes":2375
+  },
+  "shots/201599.json":{
+   "bytes":3205
+  },
+  "shots/1628374.json":{
+   "bytes":17337
+  },
+  "shots/1642928.json":{
+   "bytes":6846
+  },
+  "shots/1630178.json":{
+   "bytes":56814
+  },
+  "shots/1629162.json":{
+   "bytes":7643
+  },
+  "shots/1629027.json":{
+   "bytes":40595
+  },
+  "shots/1641715.json":{
+   "bytes":3082
+  },
+  "shots/1643544.json":{
+   "bytes":9303
+  },
+  "shots/1642355.json":{
+   "bytes":2244
+  },
+  "shots/1630590.json":{
+   "bytes":5437
+  },
+  "shots/1642267.json":{
+   "bytes":11120
+  },
+  "shots/1628991.json":{
+   "bytes":7938
+  },
+  "shots/203992.json":{
+   "bytes":12573
+  },
+  "shots/1626171.json":{
+   "bytes":22638
+  },
+  "shots/1642363.json":{
+   "bytes":11456
+  },
+  "shots/1626167.json":{
+   "bytes":20466
+  },
+  "shots/1630549.json":{
+   "bytes":20708
+  },
+  "shots/1629011.json":{
+   "bytes":9045
+  },
+  "shots/1630230.json":{
+   "bytes":25086
+  },
+  "shots/1642949.json":{
+   "bytes":3907
+  },
+  "shots/1642271.json":{
+   "bytes":10187
+  },
+  "shots/202696.json":{
+   "bytes":11110
+  },
+  "shots/1642066.json":{
+   "bytes":6336
+  },
+  "shots/1631323.json":{
+   "bytes":6647
+  },
+  "shots/1630162.json":{
+   "bytes":16460
+  },
+  "shots/1630532.json":{
+   "bytes":58242
+  },
+  "shots/1629656.json":{
+   "bytes":24817
+  },
+  "shots/1643509.json":{
+   "bytes":28531
+  },
+  "shots/1642461.json":{
+   "bytes":5852
+  },
+  "shots/1627832.json":{
+   "bytes":29732
+  },
+  "shots/1642877.json":{
+   "bytes":10629
+  },
+  "shots/1628381.json":{
+   "bytes":26915
+  },
+  "shots/1630174.json":{
+   "bytes":27398
+  },
+  "shots/1628401.json":{
+   "bytes":35911
+  },
+  "shots/1629640.json":{
+   "bytes":23686
+  },
+  "shots/1641871.json":{
+   "bytes":3549
+  },
+  "shots/1628378.json":{
+   "bytes":58204
+  },
+  "shots/1631159.json":{
+   "bytes":10303
+  },
+  "shots/1630573.json":{
+   "bytes":21556
+  },
+  "shots/1642359.json":{
+   "bytes":6919
+  },
+  "shots/1627936.json":{
+   "bytes":15148
+  },
+  "shots/1642264.json":{
+   "bytes":46257
+  },
+  "shots/1629680.json":{
+   "bytes":18990
+  },
   "shots/1627734.json":{
-   "bytes":27667
+   "bytes":27666
   },
   "shots/1643530.json":{
-   "bytes":18170
+   "bytes":18169
   },
   "shots/203991.json":{
-   "bytes":3852
+   "bytes":3851
   },
   "shots/1631199.json":{
-   "bytes":6321
+   "bytes":6320
   },
   "shots/1641761.json":{
-   "bytes":2881
+   "bytes":2880
   },
   "shots/1643588.json":{
-   "bytes":3345
+   "bytes":3344
   },
   "shots/1626172.json":{
-   "bytes":2884
+   "bytes":2883
   },
   "shots/2544.json":{
-   "bytes":33351
+   "bytes":33350
   },
   "shots/1629638.json":{
-   "bytes":51254
+   "bytes":51253
   },
   "shots/1643567.json":{
-   "bytes":16550
+   "bytes":16549
   },
   "shots/1631121.json":{
-   "bytes":7850
+   "bytes":7849
   },
   "shots/1629004.json":{
-   "bytes":19313
+   "bytes":19312
   },
   "shots/1626164.json":{
-   "bytes":55183
+   "bytes":55182
   },
   "shots/1642419.json":{
-   "bytes":20884
+   "bytes":20883
   },
   "shots/1629012.json":{
-   "bytes":26426
+   "bytes":26425
   },
   "shots/201144.json":{
-   "bytes":5227
+   "bytes":5226
   },
   "shots/1642272.json":{
-   "bytes":40593
+   "bytes":40592
   },
   "shots/203084.json":{
-   "bytes":13018
+   "bytes":13017
   },
   "shots/202695.json":{
-   "bytes":6857
+   "bytes":6856
   },
   "shots/1630264.json":{
-   "bytes":2482
+   "bytes":2481
   },
   "shots/1627759.json":{
-   "bytes":38017
+   "bytes":38016
   },
   "shots/1643418.json":{
-   "bytes":4321
+   "bytes":4320
   },
   "shots/1629655.json":{
-   "bytes":16790
+   "bytes":16789
   },
   "shots/1642874.json":{
-   "bytes":16246
+   "bytes":16245
   },
   "shots/203944.json":{
-   "bytes":47202
+   "bytes":47201
   },
   "shots/1630198.json":{
-   "bytes":17470
+   "bytes":17469
   },
   "shots/1642862.json":{
-   "bytes":6162
+   "bytes":6161
   },
   "shots/203114.json":{
-   "bytes":7099
+   "bytes":7368
   },
   "shots/1626220.json":{
-   "bytes":12988
+   "bytes":12987
   },
   "shots/1627827.json":{
-   "bytes":2623
+   "bytes":2622
   },
   "shots/203952.json":{
-   "bytes":22170
+   "bytes":23152
   },
   "shots/1629614.json":{
-   "bytes":32973
+   "bytes":32972
   },
   "shots/1630570.json":{
-   "bytes":6390
+   "bytes":6389
   },
   "shots/1629028.json":{
-   "bytes":9015
+   "bytes":9414
   },
   "shots/1642907.json":{
-   "bytes":39982
+   "bytes":39981
   },
   "shots/1642268.json":{
-   "bytes":13078
+   "bytes":13077
   },
   "shots/1642403.json":{
-   "bytes":2053
+   "bytes":2052
   },
   "shots/1630696.json":{
-   "bytes":3361
+   "bytes":3360
   },
   "shots/1629008.json":{
-   "bytes":42070
+   "bytes":42069
   },
   "shots/1627780.json":{
-   "bytes":13153
+   "bytes":13152
   },
   "shots/1631204.json":{
-   "bytes":9351
+   "bytes":9350
   },
   "shots/1642383.json":{
-   "bytes":18021
+   "bytes":18020
   },
   "shots/1626168.json":{
-   "bytes":16870
+   "bytes":16869
   },
   "shots/1629622.json":{
-   "bytes":17465
+   "bytes":17464
   },
   "shots/1631212.json":{
-   "bytes":25142
+   "bytes":27278
   },
   "shots/1642854.json":{
-   "bytes":3699
+   "bytes":3698
   },
   "shots/1631245.json":{
-   "bytes":22143
+   "bytes":22142
   },
   "shots/1629675.json":{
-   "bytes":49505
+   "bytes":49504
   },
   "shots/1630643.json":{
-   "bytes":14035
+   "bytes":14034
   },
   "shots/1631117.json":{
-   "bytes":26719
+   "bytes":26718
   },
   "shots/1643551.json":{
-   "bytes":3045
+   "bytes":3044
   },
   "shots/1643414.json":{
-   "bytes":28222
+   "bytes":28221
   },
   "shots/1642878.json":{
-   "bytes":20420
+   "bytes":21161
   },
   "shots/1630182.json":{
-   "bytes":12054
+   "bytes":12053
   },
   "shots/1628418.json":{
-   "bytes":12004
+   "bytes":12798
   },
   "shots/1628398.json":{
-   "bytes":34036
+   "bytes":34035
   },
   "shots/1642881.json":{
-   "bytes":1790
+   "bytes":1789
   },
   "shots/1643510.json":{
-   "bytes":2623
+   "bytes":2622
   },
   "shots/1630194.json":{
-   "bytes":25416
+   "bytes":25415
   },
   "shots/1641716.json":{
-   "bytes":16470
+   "bytes":16469
   },
   "shots/1629618.json":{
-   "bytes":2782
+   "bytes":2781
   },
   "shots/1643547.json":{
-   "bytes":4318
+   "bytes":4317
   },
   "shots/1643052.json":{
-   "bytes":9705
+   "bytes":9704
   },
   "shots/1642357.json":{
-   "bytes":3060
+   "bytes":3059
   },
   "shots/1627742.json":{
-   "bytes":12995
+   "bytes":12994
   },
   "shots/1641717.json":{
-   "bytes":4463
+   "bytes":4462
   },
   "shots/201935.json":{
-   "bytes":37786
+   "bytes":39173
   },
   "shots/1641740.json":{
-   "bytes":7652
+   "bytes":7651
   },
   "shots/1631157.json":{
-   "bytes":34034
+   "bytes":34033
   },
   "shots/1641869.json":{
-   "bytes":3031
-  },
-  "shots/1630183.json":{
-   "bytes":45465
-  },
-  "shots/1642879.json":{
-   "bytes":2383
-  },
-  "shots/1630245.json":{
-   "bytes":47602
-  },
-  "shots/1626145.json":{
-   "bytes":7411
-  },
-  "shots/1643415.json":{
-   "bytes":30662
-  },
-  "shots/1627884.json":{
-   "bytes":22831
-  },
-  "shots/1628989.json":{
-   "bytes":26177
-  },
-  "shots/1629731.json":{
-   "bytes":9687
-  },
-  "shots/1629674.json":{
-   "bytes":21847
-  },
-  "shots/1642910.json":{
-   "bytes":3492
-  },
-  "shots/1629048.json":{
-   "bytes":8557
-  },
-  "shots/1642855.json":{
-   "bytes":12691
-  },
-  "shots/1642382.json":{
-   "bytes":5747
-  },
-  "shots/203932.json":{
-   "bytes":24899
-  },
-  "shots/1630551.json":{
-   "bytes":4441
-  },
-  "shots/1642394.json":{
-   "bytes":6348
-  },
-  "shots/203924.json":{
-   "bytes":17882
-  },
-  "shots/1630228.json":{
-   "bytes":35826
-  },
-  "shots/1627739.json":{
-   "bytes":18286
-  },
-  "shots/1642269.json":{
-   "bytes":2073
-  },
-  "shots/1628970.json":{
-   "bytes":35377
-  },
-  "shots/league_zones.json":{
-   "bytes":1396
-  },
-  "shots/1641783.json":{
-   "bytes":28791
-  },
-  "shots/1642843.json":{
-   "bytes":52046
-  },
-  "shots/1630658.json":{
-   "bytes":2496
-  },
-  "shots/1629029.json":{
-   "bytes":74772
-  },
-  "shots/1630208.json":{
-   "bytes":2069
-  },
-  "shots/201939.json":{
-   "bytes":24486
-  },
-  "shots/1641824.json":{
-   "bytes":33736
-  },
-  "shots/1629750.json":{
-   "bytes":17858
-  },
-  "shots/1642863.json":{
-   "bytes":15927
-  },
-  "shots/1627826.json":{
-   "bytes":20252
-  },
-  "shots/1630619.json":{
-   "bytes":2509
-  },
-  "shots/1630249.json":{
-   "bytes":4433
-  },
-  "shots/1642875.json":{
-   "bytes":2078
-  },
-  "shots/1628415.json":{
-   "bytes":39490
-  },
-  "shots/1630530.json":{
-   "bytes":26539
-  },
-  "shots/1631321.json":{
-   "bytes":19291
-  },
-  "shots/1642434.json":{
-   "bytes":3997
-  },
-  "shots/1643419.json":{
-   "bytes":5166
-  },
-  "shots/1630567.json":{
-   "bytes":47021
-  },
-  "shots/1642859.json":{
-   "bytes":13139
-  },
-  "shots/1642273.json":{
-   "bytes":42766
-  },
-  "shots/1631248.json":{
-   "bytes":17483
-  },
-  "shots/1629013.json":{
-   "bytes":25020
-  },
-  "shots/1643570.json":{
-   "bytes":4517
-  },
-  "shots/1641737.json":{
-   "bytes":7919
-  },
-  "shots/1630224.json":{
-   "bytes":34466
-  },
-  "shots/1643589.json":{
-   "bytes":2203
-  },
-  "shots/1629639.json":{
-   "bytes":50779
-  },
-  "shots/1642377.json":{
-   "bytes":26541
-  },
-  "shots/201942.json":{
-   "bytes":21114
-  },
-  "shots/1643024.json":{
-   "bytes":2058
-  },
-  "shots/1642844.json":{
-   "bytes":38091
-  },
-  "shots/1631255.json":{
-   "bytes":13523
-  },
-  "shots/1642281.json":{
-   "bytes":14343
-  },
-  "shots/1641854.json":{
-   "bytes":4950
-  },
-  "shots/1629632.json":{
-   "bytes":27693
-  },
-  "shots/1631097.json":{
-   "bytes":10970
-  },
-  "shots/203935.json":{
-   "bytes":15412
-  },
-  "shots/1629018.json":{
-   "bytes":7978
-  },
-  "shots/1643717.json":{
-   "bytes":7300
-  },
-  "shots/1630540.json":{
-   "bytes":16502
-  },
-  "shots/1626181.json":{
-   "bytes":29264
-  },
-  "shots/1642852.json":{
-   "bytes":29395
-  },
-  "shots/1642278.json":{
-   "bytes":10783
-  },
-  "shots/1641842.json":{
-   "bytes":16082
-  },
-  "shots/1629673.json":{
-   "bytes":20930
-  },
-  "shots/1641706.json":{
-   "bytes":50793
-  },
-  "shots/1630700.json":{
-   "bytes":26740
-  },
-  "shots/1630583.json":{
-   "bytes":9408
-  },
-  "shots/1642346.json":{
-   "bytes":11649
-  },
-  "shots/1643412.json":{
-   "bytes":17037
-  },
-  "shots/1642868.json":{
-   "bytes":13241
-  },
-  "shots/1641747.json":{
-   "bytes":2334
-  },
-  "shots/1629130.json":{
-   "bytes":23592
-  },
-  "shots/1630311.json":{
-   "bytes":2491
-  },
-  "shots/1630192.json":{
-   "bytes":2359
-  },
-  "shots/1643516.json":{
-   "bytes":17400
-  },
-  "shots/1641710.json":{
-   "bytes":27683
-  },
-  "shots/1631107.json":{
-   "bytes":6453
-  },
-  "shots/1642350.json":{
-   "bytes":12641
-  },
-  "shots/1630595.json":{
-   "bytes":40371
-  },
-  "shots/1642262.json":{
-   "bytes":2605
-  },
-  "shots/1643536.json":{
-   "bytes":3397
-  },
-  "shots/1631170.json":{
-   "bytes":34598
-  },
-  "shots/1642848.json":{
-   "bytes":22792
-  },
-  "shots/1641767.json":{
-   "bytes":2073
-  },
-  "shots/1641730.json":{
-   "bytes":19933
-  },
-  "shots/1642389.json":{
-   "bytes":4288
-  },
-  "shots/1626162.json":{
-   "bytes":26714
-  },
-  "shots/1642366.json":{
-   "bytes":9164
-  },
-  "shots/1629628.json":{
-   "bytes":35658
-  },
-  "shots/1631218.json":{
-   "bytes":6178
-  },
-  "shots/1631131.json":{
-   "bytes":4431
-  },
-  "shots/201142.json":{
-   "bytes":41198
-  },
-  "shots/1629014.json":{
-   "bytes":28641
-  },
-  "shots/1642274.json":{
-   "bytes":9687
-  },
-  "shots/1643520.json":{
-   "bytes":4182
-  },
-  "shots/1641771.json":{
-   "bytes":9946
-  },
-  "shots/1630560.json":{
-   "bytes":2675
-  },
-  "shots/1630188.json":{
-   "bytes":25293
-  },
-  "shots/1630167.json":{
-   "bytes":24100
-  },
-  "shots/1642258.json":{
-   "bytes":25065
-  },
-  "shots/1628384.json":{
-   "bytes":31123
-  },
-  "shots/1628404.json":{
-   "bytes":20412
-  },
-  "shots/1629645.json":{
-   "bytes":2361
-  },
-  "shots/1630171.json":{
-   "bytes":17204
-  },
-  "shots/1642864.json":{
-   "bytes":11991
-  },
-  "shots/1628392.json":{
-   "bytes":21528
-  },
-  "shots/1643633.json":{
-   "bytes":7756
-  },
-  "shots/203954.json":{
-   "bytes":35468
-  },
-  "shots/1641989.json":{
-   "bytes":5923
-  },
-  "shots/1631222.json":{
-   "bytes":16620
-  },
-  "shots/1643408.json":{
-   "bytes":45146
-  },
-  "shots/1627749.json":{
-   "bytes":16069
-  },
-  "shots/1643721.json":{
-   "bytes":1929
-  },
-  "shots/203903.json":{
-   "bytes":9422
-  },
-  "shots/1630598.json":{
-   "bytes":35754
-  },
-  "shots/1643409.json":{
-   "bytes":31584
-  },
-  "shots/1630577.json":{
-   "bytes":28546
-  },
-  "shots/1642865.json":{
-   "bytes":45245
-  },
-  "shots/1642920.json":{
-   "bytes":18111
-  },
-  "shots/1630170.json":{
-   "bytes":30493
-  },
-  "shots/1643624.json":{
-   "bytes":5727
-  },
-  "shots/1629652.json":{
-   "bytes":26819
-  },
-  "shots/1643018.json":{
-   "bytes":13131
-  },
-  "shots/1630166.json":{
-   "bytes":44751
-  },
-  "shots/1642259.json":{
-   "bytes":23731
-  },
-  "shots/1629605.json":{
    "bytes":3030
   },
+  "shots/1630183.json":{
+   "bytes":45464
+  },
+  "shots/1642879.json":{
+   "bytes":2382
+  },
+  "shots/1630245.json":{
+   "bytes":47601
+  },
+  "shots/1626145.json":{
+   "bytes":7410
+  },
+  "shots/1643415.json":{
+   "bytes":30661
+  },
+  "shots/1627884.json":{
+   "bytes":22830
+  },
+  "shots/1628989.json":{
+   "bytes":26176
+  },
+  "shots/1629731.json":{
+   "bytes":9686
+  },
+  "shots/1629674.json":{
+   "bytes":21846
+  },
+  "shots/1642910.json":{
+   "bytes":3491
+  },
+  "shots/1629048.json":{
+   "bytes":8556
+  },
+  "shots/1642855.json":{
+   "bytes":13791
+  },
+  "shots/1642382.json":{
+   "bytes":5746
+  },
+  "shots/203932.json":{
+   "bytes":24898
+  },
+  "shots/1630551.json":{
+   "bytes":4440
+  },
+  "shots/1642394.json":{
+   "bytes":6347
+  },
+  "shots/203924.json":{
+   "bytes":17881
+  },
+  "shots/1630228.json":{
+   "bytes":35825
+  },
+  "shots/1627739.json":{
+   "bytes":18285
+  },
+  "shots/1642269.json":{
+   "bytes":2072
+  },
+  "shots/1628970.json":{
+   "bytes":35376
+  },
+  "shots/league_zones.json":{
+   "bytes":1395
+  },
+  "shots/1641783.json":{
+   "bytes":28790
+  },
+  "shots/1642843.json":{
+   "bytes":52045
+  },
+  "shots/1630658.json":{
+   "bytes":2495
+  },
+  "shots/1629029.json":{
+   "bytes":74771
+  },
+  "shots/1630208.json":{
+   "bytes":2068
+  },
+  "shots/201939.json":{
+   "bytes":24485
+  },
+  "shots/1641824.json":{
+   "bytes":35838
+  },
+  "shots/1629750.json":{
+   "bytes":17857
+  },
+  "shots/1642863.json":{
+   "bytes":15926
+  },
+  "shots/1627826.json":{
+   "bytes":20251
+  },
+  "shots/1630619.json":{
+   "bytes":2508
+  },
+  "shots/1630249.json":{
+   "bytes":4432
+  },
+  "shots/1642875.json":{
+   "bytes":2077
+  },
+  "shots/1628415.json":{
+   "bytes":39489
+  },
+  "shots/1630530.json":{
+   "bytes":26538
+  },
+  "shots/1631321.json":{
+   "bytes":19983
+  },
+  "shots/1642434.json":{
+   "bytes":3996
+  },
+  "shots/1643419.json":{
+   "bytes":5165
+  },
+  "shots/1630567.json":{
+   "bytes":47020
+  },
+  "shots/1642859.json":{
+   "bytes":13138
+  },
+  "shots/1642273.json":{
+   "bytes":45616
+  },
+  "shots/1631248.json":{
+   "bytes":17482
+  },
+  "shots/1629013.json":{
+   "bytes":25019
+  },
+  "shots/1643570.json":{
+   "bytes":4516
+  },
+  "shots/1641737.json":{
+   "bytes":7918
+  },
+  "shots/1630224.json":{
+   "bytes":34465
+  },
+  "shots/1643589.json":{
+   "bytes":2202
+  },
+  "shots/1629639.json":{
+   "bytes":50778
+  },
+  "shots/1642377.json":{
+   "bytes":26540
+  },
+  "shots/201942.json":{
+   "bytes":21113
+  },
+  "shots/1643024.json":{
+   "bytes":2057
+  },
+  "shots/1642844.json":{
+   "bytes":38090
+  },
+  "shots/1631255.json":{
+   "bytes":13522
+  },
+  "shots/1642281.json":{
+   "bytes":15722
+  },
+  "shots/1641854.json":{
+   "bytes":4949
+  },
+  "shots/1629632.json":{
+   "bytes":27692
+  },
+  "shots/1631097.json":{
+   "bytes":10969
+  },
+  "shots/203935.json":{
+   "bytes":15411
+  },
+  "shots/1629018.json":{
+   "bytes":7977
+  },
+  "shots/1643717.json":{
+   "bytes":7299
+  },
+  "shots/1630540.json":{
+   "bytes":16501
+  },
+  "shots/1626181.json":{
+   "bytes":29263
+  },
+  "shots/1642852.json":{
+   "bytes":29394
+  },
+  "shots/1642278.json":{
+   "bytes":10782
+  },
+  "shots/1641842.json":{
+   "bytes":16081
+  },
+  "shots/1629673.json":{
+   "bytes":20929
+  },
+  "shots/1641706.json":{
+   "bytes":50792
+  },
+  "shots/1630700.json":{
+   "bytes":26739
+  },
+  "shots/1630583.json":{
+   "bytes":9407
+  },
+  "shots/1642346.json":{
+   "bytes":11648
+  },
+  "shots/1643412.json":{
+   "bytes":17036
+  },
+  "shots/1642868.json":{
+   "bytes":13240
+  },
+  "shots/1641747.json":{
+   "bytes":2333
+  },
+  "shots/1629130.json":{
+   "bytes":23591
+  },
+  "shots/1630311.json":{
+   "bytes":2490
+  },
+  "shots/1630192.json":{
+   "bytes":2358
+  },
+  "shots/1643516.json":{
+   "bytes":17399
+  },
+  "shots/1641710.json":{
+   "bytes":27682
+  },
+  "shots/1631107.json":{
+   "bytes":6593
+  },
+  "shots/1642350.json":{
+   "bytes":12640
+  },
+  "shots/1630595.json":{
+   "bytes":40370
+  },
+  "shots/1642262.json":{
+   "bytes":2604
+  },
+  "shots/1643536.json":{
+   "bytes":3396
+  },
+  "shots/1631170.json":{
+   "bytes":34597
+  },
+  "shots/1642848.json":{
+   "bytes":25045
+  },
+  "shots/1641767.json":{
+   "bytes":2072
+  },
+  "shots/1641730.json":{
+   "bytes":19932
+  },
+  "shots/1642389.json":{
+   "bytes":4287
+  },
+  "shots/1626162.json":{
+   "bytes":26713
+  },
+  "shots/1642366.json":{
+   "bytes":9163
+  },
+  "shots/1629628.json":{
+   "bytes":35657
+  },
+  "shots/1631218.json":{
+   "bytes":6177
+  },
+  "shots/1631131.json":{
+   "bytes":4430
+  },
+  "shots/201142.json":{
+   "bytes":41197
+  },
+  "shots/1629014.json":{
+   "bytes":28640
+  },
+  "shots/1642274.json":{
+   "bytes":9686
+  },
+  "shots/1643520.json":{
+   "bytes":4181
+  },
+  "shots/1641771.json":{
+   "bytes":9945
+  },
+  "shots/1630560.json":{
+   "bytes":4255
+  },
+  "shots/1630188.json":{
+   "bytes":26528
+  },
+  "shots/1630167.json":{
+   "bytes":24099
+  },
+  "shots/1642258.json":{
+   "bytes":25064
+  },
+  "shots/1628384.json":{
+   "bytes":31122
+  },
+  "shots/1628404.json":{
+   "bytes":20411
+  },
+  "shots/1629645.json":{
+   "bytes":2360
+  },
+  "shots/1630171.json":{
+   "bytes":17894
+  },
+  "shots/1642864.json":{
+   "bytes":11990
+  },
+  "shots/1628392.json":{
+   "bytes":21527
+  },
+  "shots/1643633.json":{
+   "bytes":7755
+  },
+  "shots/203954.json":{
+   "bytes":35467
+  },
+  "shots/1641989.json":{
+   "bytes":5922
+  },
+  "shots/1631222.json":{
+   "bytes":16619
+  },
+  "shots/1643408.json":{
+   "bytes":47425
+  },
+  "shots/1627749.json":{
+   "bytes":16068
+  },
+  "shots/1643721.json":{
+   "bytes":1928
+  },
+  "shots/203903.json":{
+   "bytes":9421
+  },
+  "shots/1630598.json":{
+   "bytes":35753
+  },
+  "shots/1643409.json":{
+   "bytes":31583
+  },
+  "shots/1630577.json":{
+   "bytes":28545
+  },
+  "shots/1642865.json":{
+   "bytes":45244
+  },
+  "shots/1642920.json":{
+   "bytes":18110
+  },
+  "shots/1630170.json":{
+   "bytes":30492
+  },
+  "shots/1643624.json":{
+   "bytes":5726
+  },
+  "shots/1629652.json":{
+   "bytes":26818
+  },
+  "shots/1643018.json":{
+   "bytes":13130
+  },
+  "shots/1630166.json":{
+   "bytes":46325
+  },
+  "shots/1642259.json":{
+   "bytes":24148
+  },
+  "shots/1629605.json":{
+   "bytes":3029
+  },
   "shots/1642449.json":{
-   "bytes":3778
+   "bytes":3777
   },
   "shots/203083.json":{
-   "bytes":11229
+   "bytes":11228
   },
   "shots/1642275.json":{
-   "bytes":11259
+   "bytes":11258
   },
   "shots/1628983.json":{
-   "bytes":73770
+   "bytes":73769
   },
   "shots/203484.json":{
-   "bytes":16598
+   "bytes":16597
   },
   "shots/201143.json":{
-   "bytes":13753
+   "bytes":13752
   },
   "shots/1642367.json":{
-   "bytes":4019
+   "bytes":4018
   },
   "shots/1631126.json":{
-   "bytes":3048
+   "bytes":3047
   },
   "shots/1641731.json":{
-   "bytes":17531
+   "bytes":17671
   },
   "shots/1629111.json":{
-   "bytes":8292
+   "bytes":8291
   },
   "shots/1642849.json":{
-   "bytes":20966
+   "bytes":20965
   },
   "shots/1642263.json":{
-   "bytes":23121
+   "bytes":23120
   },
   "shots/1643813.json":{
-   "bytes":3585
+   "bytes":3584
   },
   "shots/1629023.json":{
-   "bytes":30818
+   "bytes":30817
   },
   "shots/1630202.json":{
-   "bytes":36259
+   "bytes":36258
   },
   "shots/1641711.json":{
-   "bytes":13614
+   "bytes":13613
   },
   "shots/1631106.json":{
-   "bytes":27644
+   "bytes":27643
   },
   "shots/1630193.json":{
-   "bytes":38674
+   "bytes":38673
   },
   "shots/1643517.json":{
-   "bytes":3658
+   "bytes":3657
   },
   "shots/201572.json":{
-   "bytes":31887
+   "bytes":31886
   },
   "shots/1628370.json":{
-   "bytes":19690
+   "bytes":19689
   },
   "shots/1641750.json":{
-   "bytes":8653
+   "bytes":8652
   },
   "shots/1628389.json":{
-   "bytes":36006
+   "bytes":38373
   },
   "shots/1642347.json":{
-   "bytes":24088
+   "bytes":24087
   },
   "shots/1643413.json":{
-   "bytes":26338
+   "bytes":26337
   },
   "shots/1627752.json":{
-   "bytes":2523
+   "bytes":2522
   },
   "shots/1641707.json":{
-   "bytes":16095
+   "bytes":16094
   },
   "shots/1628960.json":{
-   "bytes":23099
+   "bytes":23098
   },
   "shots/1642853.json":{
-   "bytes":3259
+   "bytes":3258
   },
   "shots/1642384.json":{
-   "bytes":4235
+   "bytes":4234
+  },
+  "shots/1631215.json":{
+   "bytes":1792
   },
   "shots/1631096.json":{
-   "bytes":5401
+   "bytes":5400
   },
   "shots/1630557.json":{
-   "bytes":13644
+   "bytes":13643
   },
   "shots/1642404.json":{
-   "bytes":5823
+   "bytes":5822
   },
   "shots/203471.json":{
-   "bytes":14163
+   "bytes":14162
   },
   "shots/1628976.json":{
-   "bytes":23491
+   "bytes":23490
   },
   "shots/203076.json":{
-   "bytes":47481
+   "bytes":49968
   },
   "shots/1642845.json":{
-   "bytes":38060
+   "bytes":38059
   }
  }
 }
