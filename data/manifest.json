@@ -1,5 +1,5 @@
 {
- "generated_at":"2026-12-09T08:36:04+00:00",
+ "generated_at":"2026-12-10T08:38:50+00:00",
  "season":"2026-27",
  "sources":[
   {
@@ -27,7 +27,7 @@
  "total_bytes":21779798,
  "files":{
   "players/index_totals.json":{
-   "bytes":109738
+   "bytes":109739
   },
   "players/gamelogs_2025-26.json":{
    "bytes":2798377
@@ -36,13 +36,13 @@
    "bytes":130343
   },
   "players/gamelogs.json":{
-   "bytes":793224
+   "bytes":793223
   },
   "players/deep_ids.json":{
    "bytes":7861
   },
   "players/index.json":{
-   "bytes":119280
+   "bytes":119281
   },
   "players/career/1627747.json":{
    "bytes":2852
@@ -1059,7 +1059,7 @@
    "bytes":549
   },
   "players/career/203924.json":{
-   "bytes":2659
+   "bytes":2660
   },
   "players/career/1630228.json":{
    "bytes":1738
@@ -1680,7 +1680,7 @@
    "bytes":6882
   },
   "finance/trade.json":{
-   "bytes":140811
+   "bytes":140809
   },
   "games/2016-17.json":{
    "bytes":180751
@@ -2025,7 +2025,7 @@
    "bytes":6417
   },
   "shots/1642914.json":{
-   "bytes":18803
+   "bytes":18939
   },
   "shots/1630703.json":{
    "bytes":34837
@@ -2721,7 +2721,7 @@
    "bytes":6348
   },
   "shots/203924.json":{
-   "bytes":17882
+   "bytes":17746
   },
   "shots/1630228.json":{
    "bytes":38189
