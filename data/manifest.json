@@ -1,5 +1,5 @@
 {
- "generated_at":"2026-12-11T08:39:06+00:00",
+ "generated_at":"2026-12-12T08:37:40+00:00",
  "season":"2026-27",
  "sources":[
   {
@@ -24,7 +24,7 @@
   }
  ],
  "file_count":1052,
- "total_bytes":22143527,
+ "total_bytes":22143523,
  "files":{
   "players/index_totals.json":{
    "bytes":109949
@@ -33,7 +33,7 @@
    "bytes":2798377
   },
   "players/profiles.json":{
-   "bytes":130343
+   "bytes":130342
   },
   "players/gamelogs.json":{
    "bytes":823275
@@ -1668,10 +1668,10 @@
    "bytes":153715
   },
   "teams/rosters.json":{
-   "bytes":80842
+   "bytes":80841
   },
   "teams/stats.json":{
-   "bytes":82395
+   "bytes":82393
   },
   "teams/lineups.json":{
    "bytes":65965
