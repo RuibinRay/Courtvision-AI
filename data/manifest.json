@@ -1,5 +1,5 @@
 {
- "generated_at":"2026-12-24T14:55:50+00:00",
+ "generated_at":"2026-12-25T08:35:56+00:00",
  "season":"2026-27",
  "sources":[
   {
@@ -24,7 +24,7 @@
   }
  ],
  "file_count":1076,
- "total_bytes":24806079,
+ "total_bytes":24798981,
  "files":{
   "players/index_totals.json":{
    "bytes":113593
@@ -33,7 +33,7 @@
    "bytes":2798377
   },
   "players/profiles.json":{
-   "bytes":133534
+   "bytes":133505
   },
   "players/gamelogs.json":{
    "bytes":1044791
@@ -1704,10 +1704,10 @@
    "bytes":153715
   },
   "teams/rosters.json":{
-   "bytes":81147
+   "bytes":80986
   },
   "teams/stats.json":{
-   "bytes":82829
+   "bytes":82823
   },
   "teams/lineups.json":{
    "bytes":66031
@@ -1800,7 +1800,7 @@
    "bytes":4344
   },
   "shots/1630169.json":{
-   "bytes":17818
+   "bytes":17816
   },
   "shots/1643410.json":{
    "bytes":24272
@@ -2109,7 +2109,7 @@
    "bytes":47895
   },
   "shots/1641744.json":{
-   "bytes":22312
+   "bytes":21738
   },
   "shots/1643515.json":{
    "bytes":24301
@@ -2124,7 +2124,7 @@
    "bytes":11614
   },
   "shots/1629021.json":{
-   "bytes":17712
+   "bytes":17164
   },
   "shots/1630200.json":{
    "bytes":39855
@@ -2163,7 +2163,7 @@
    "bytes":20358
   },
   "shots/1628396.json":{
-   "bytes":3621
+   "bytes":3618
   },
   "shots/1642860.json":{
    "bytes":16081
@@ -2388,7 +2388,7 @@
    "bytes":3212
   },
   "shots/1628374.json":{
-   "bytes":30275
+   "bytes":28294
   },
   "shots/1642928.json":{
    "bytes":8404
@@ -2688,7 +2688,7 @@
    "bytes":12060
   },
   "shots/1628418.json":{
-   "bytes":17027
+   "bytes":15943
   },
   "shots/1628398.json":{
    "bytes":41345
@@ -2892,7 +2892,7 @@
    "bytes":2350
   },
   "shots/1629639.json":{
-   "bytes":62364
+   "bytes":62362
   },
   "shots/1642377.json":{
    "bytes":35582
@@ -2973,7 +2973,7 @@
    "bytes":36683
   },
   "shots/1630311.json":{
-   "bytes":3344
+   "bytes":2769
   },
   "shots/1630192.json":{
    "bytes":2488
@@ -3054,7 +3054,7 @@
    "bytes":34114
   },
   "shots/1642258.json":{
-   "bytes":35375
+   "bytes":33242
   },
   "shots/1628384.json":{
    "bytes":41938
